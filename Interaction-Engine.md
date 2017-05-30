@@ -34,5 +34,3 @@ When you're ready to begin building your VR application with the Interaction Eng
 [rigidbody]: https://docs.unity3d.com/ScriptReference/Rigidbody.html
 [collider]: https://docs.unity3d.com/ScriptReference/Collider.html
 [joint]: https://docs.unity3d.com/Manual/Joints.html
-[unity script callback order]: https://docs.unity3d.com/uploads/Main/monobehaviour_flowchart.svg
-[execution order]: https://docs.unity3d.com/Manual/ExecutionOrder.html
