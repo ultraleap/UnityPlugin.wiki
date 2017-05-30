@@ -1,8 +1,10 @@
 # Getting Started with Unity Modules
 
-## If you are starting a new project
+## Installing the modules
 
-Core is the only dependency for any Module. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage]. You can import new modules into your project at any time; to upgrade a module, simply delete its folder from your project to get rid of all of the files in that module, then import the latest module version. (However, if you are upgrading from a pre-4.1.7-Core module, see the "If you are upgrading" section below).
+Core is the only dependency for any Module. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage]. You can import new modules into your project at any time; to upgrade a module, simply delete its folder from your project to get rid of all of the files in that module, then import the latest module version.
+
+If your project already contains older versions of our modules, check out [[ our upgrade instructions | Upgrading-Unity-Modules ]] (it's easy).
 
 ## Which modules are right for you?
 
@@ -21,10 +23,6 @@ Core is the only dependency for any Module. If you are installing any Unity Modu
   - **[[Hands Module 2.1.1 | Hands-Module]]**
     
     The tools you need to rig your 3D hand assets to work with Leap hands, including the powerful [[auto-rigging tool | handsmodule#autorigging ]].
-
-## If you are upgrading
-
-Module folder structure was changed significantly in Core 4.1.7, to make future updates much less of a hassle. However, this means that if you are upgrading from a project containing Core 4.1.6 or earlier, Interaction Engine 0.3.1 or earlier, Hands 2.1.1 or earlier, or any of the UI Input, Attachments, or Detection Examples modules, you will need to take special care during the upgrade process to delete all old files before importing any new module. Check out our [[instructions for upgrading | Upgrading-Unity-Modules]].
 
 ## Looking for the API docs?
 
