@@ -5,7 +5,7 @@
   - [[Graphic Renderer | Graphic-Renderer ]]
   - [[Hands Module | Hands-Module ]]
 
-[[ Upgrading Modules | Upgrading-Modules ]]
+[[ Upgrading Modules | Upgrading-Unity-Modules ]]
 
 [API Documentation][doxygen]
 
