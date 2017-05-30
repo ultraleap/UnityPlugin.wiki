@@ -22,9 +22,10 @@ To upgrade to the latest version of Core and the latest Modules:
 
 1. Delete the Core module's scripts.
   - Delete `Assets/LeapMotion`.
-2. Delete modules scripts found in `LeapMotionModules`.
-  - Delete `Assets/Plugins/LeapCSharp.NET3.5.dll`
+2. Delete other modules' scripts.
+  - Delete `Assets/LeapMotionModules`
 3. Delete Leap plugins from their old locations.
+  - Delete `Assets/Plugins/LeapCSharp.NET3.5.dll`
   - Delete `Assets/Plugins/libLeapC.so`
   - Delete `Assets/Plugins/x86/LeapC.dll`
   - Delete `Assets/Plugins/x86_64/LeapC.dll`
