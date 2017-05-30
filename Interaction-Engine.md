@@ -138,7 +138,7 @@ The Interaction Engine provides two fundamental MonoBehaviour components that en
 - **MORE STUFF TO COME**
 
 [devsite]: https://developer.leapmotion.com/unity "Leap Motion Unity Developer site"
-[blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg&t=2s "Leap Motion Blocks demo"
+[blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg&t=1m11s "Leap Motion Blocks demo"
 [rigidbody]: https://docs.unity3d.com/ScriptReference/Rigidbody.html
 [collider]: https://docs.unity3d.com/ScriptReference/Collider.html
 [joint]: https://docs.unity3d.com/Manual/Joints.html
