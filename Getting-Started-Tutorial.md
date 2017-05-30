@@ -10,7 +10,7 @@ You will notice that the cube is pure white!  You can change the vertex color of
 
 Head back to the graphic renderer and notice the section at the bottom of the interface named `Graphic Features`.  Press the `+` button to add a new feature, and select the `Texture` option from the dropdown.  You will see a new element has been added to the list!
 
-![][Tutorial_AddedATextureFeature]
+![][Tutorial_AddingATextureFeature]
 
 We have just given our graphics the ability to wrap textures onto their surface.  Head back to the graphic and notice that a property field has appeared that allows you to assign a texture to it.  Go ahead and choose a texture you want to assign to your mesh.  Once you do, you should see a button appear that says `Refresh Atlas`.  The same button exists on the graphic renderer as well.  Pressing this button updates all of the textures used by the graphic renderer, which is necessary to observe any texture-related changes.  Press the button now and see your texture mapped onto the graphic!
 
@@ -36,7 +36,7 @@ This shows how it is possible for there to be multiple different rendering group
 
 [Tutorial_CreatingBakedRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreatingBakedRenderer.gif
 [Tutorial_AddCubeMeshGraphic]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddCubeMeshGraphic.gif
-[Tutorial_AddedATextureFeature]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddedATextureFeature.gif
+[Tutorial_AddingATextureFeature]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddingATextureFeature.gif
 [Tutorial_AddingATexture]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddingATexture.gif
 [Tutorial_LotsOfGraphics]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_LotsOfGraphics.gif
 [Tutorial_CreateDynamicRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreateDynamicRenderer.gif
