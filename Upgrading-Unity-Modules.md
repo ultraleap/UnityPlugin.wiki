@@ -9,9 +9,9 @@ To upgrade a module, simply delete the relevant folder in `LeapMotion` and impor
 
 Note that if you are upgrading Core, it is recommended that you also ensure your modules are up-to-date, especially if you encounter build errors after the upgrade.
 
-## Special upgrade instructions (projects containing modules older than June 1st, 2016)
+## Special upgrade instructions (projects containing modules older than June 1st, 2017)
 
-If your project contains modules released prior to June 1st, 2016, you'll have a one-time special upgrade path to follow to get up-to-date.
+If your project contains modules released prior to June 1st, 2017, you'll have a one-time special upgrade path to follow to get up-to-date.
 
 Leap Motion's Unity Modules prior to June 1st placed its files in the following locations in your Assets folder:
 
