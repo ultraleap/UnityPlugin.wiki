@@ -133,3 +133,6 @@ _intObj.AddAngularAcceleration(myAngularAccelerationAmount)
 ```
 
 These accelerations are ultimately applied using the Rigidbody forces API, but are also noted by the "soft contact" system, to prevent the object from nudging its way _through_ any interaction controllers due to repeated application of these forces.
+
+[unity script callback order]: https://docs.unity3d.com/uploads/Main/monobehaviour_flowchart.svg
+[execution order]: https://docs.unity3d.com/Manual/ExecutionOrder.html
