@@ -28,6 +28,10 @@ For more details on upgrading modules, or if your project already contains older
 
 Unity Modules are generally well-documented! If you're looking for more granular details on Core or any module, don't hesitate to dive into our [Doxygen-generated API documentation for the whole Unity Modules codebase]. **Coming Soon!**
 
+## Questions not answered here?
+
+Hop on over to [the developer forum][devforum] and post your question! We'll see how we can help.
+
 ## Deprecated modules
 
 These modules are currently compatible as of Core 4.1.7, but may become unsupported in the future.
@@ -49,4 +53,5 @@ These modules are currently compatible as of Core 4.1.7, but may become unsuppor
   Utility scripts in Core (since 4.1.7) largely reproduce the functionality contained in this module.
 
 [devpage]: https://developer.leapmotion.com/unity/
+devforum: https://community.leapmotion.com/c/development
 [Blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg
