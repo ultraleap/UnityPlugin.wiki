@@ -2,7 +2,7 @@
 
 ## If you are starting a new project
 
-Core is the only dependency for any Module. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage].
+Core is the only dependency for any Module. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage]. You can import new modules into your project at any time; to upgrade a module, simple delete its folder from your project to get rid of all of the files in that module, then import the latest module version. (However, if you are upgrading from a pre-4.1.7-Core module, see the section below).
 
 ## If you are upgrading
 
