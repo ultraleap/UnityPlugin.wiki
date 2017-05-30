@@ -1,5 +1,3 @@
-# Leap Motion Unity Modules
-
 ### If you are starting a new project
 
 Each module is designed to depend only on Core. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage].
