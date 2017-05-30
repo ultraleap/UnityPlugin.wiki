@@ -1,4 +1,4 @@
-### Working with PhysX objects in Unity
+# Working with PhysX objects in Unity
 
 Before scripting behavior with the Interaction Engine, you should know the basics of working with PhysX Rigidbodies in Unity. Most importantly, you should understand Unity's physics scripting execution order:
 
@@ -17,7 +17,7 @@ Naturally, because the Interaction Engine deals entirely in physics objects, **a
 - The update order (FixedUpdate, PhysX, Update) implies that if you move physics objects via their Rigidbodies during Update and not during FixedUpdate, the new positions/rotations will not be visible until the *next* update cycle, after the physics engine manipulates objects' Transforms via their Rigidbodies.
 - When you move a PhysX object (Rigidbody) via its Transform (`transform.position` or `transform.rotation`) _instead of its Rigidbody_ (`rigidbody.position` or `rigidbody.rotation`), you **force PhysX to immediately do some heavy recalculations internally**, so if you do this a lot to a bunch of physics objects a frame, it could be bad news for your framerate. Generally, we don't recommend doing this! (But sometimes it's necessary.)
 
-### Writing custom behaviors for interaction objects
+# Writing custom behaviors for interaction objects
 
 Be sure to take a look at examples 2 through 6 to see how interaction objects can have their behavior fine-tuned to meet the specific needs of your application. The standard workflow for writing custom scripts for interaction objects goes something like this:
 
@@ -40,29 +40,29 @@ public class CustomInteractionScript : MonoBehaviour {
 ```
 - Check out the API documentation (or take advantage of IntelliSense!) for the [[ InteractionBehaviour | TODO-Link-To-API  ]] class to get a sense of what behavior you can control through scripting, or look at the examples below.
 
-## Examples for defining custom interaction behaviors
+# Examples for defining custom interaction behaviors
 
-### Disabling/enabling interaction types at runtime
+## Disabling/enabling interaction types at runtime
 
 Disabling and enabling **hover**, **contact**, or **grasping** at or before runtime is a first-class feature of the Interaction Engine. You have two ways to do this:
 
-#### Option 1: Using controller interaction types
+### Option 1: Using controller interaction types
 
 The [[ InteractionController | TODO-Link-To-API ]] class provides the `enableHovering`, `enableContact`, and `enableGrasping` properties. Setting any of these properties to false will immediately fire "End" events for the corresponding interaction type and prevent the corresponding interactions from occurring **from this controller towards any interaction object**.
 
-#### Option 2: Using object interaction overrides
+### Option 2: Using object interaction overrides
 
 The [[ InteractionBehaviour | TODO-Link-To-API ]] class provides the `ignoreHover`, `ignoreContact`, and `ignoreGrasping` properties. Setting any of these properties to true will immediately fire "End" events for the corresponding interaction type (for this object only) and prevent the corresponding interactions from occurring **from any controller towards this interaction object**.
 
-### Constraining an object's held position and rotation
+## Constraining an object's held position and rotation
 
-#### Option 1: Use PhysX constraints
+### Option 1: Use PhysX constraints
 
 The Interaction Engine will obey the constraints you impose on interaction objects whose Rigidbodies you constrain using [Joint][joint] components. If you grasp a *non-kinematic* interaction object that has a Joint attached to it, the object will obey the constraints imposed by that joint.
 
 **If you add or remove an interaction object's Joints at runtime** and your object is graspable, you should call `_intObj.RefreshPositionLockedState()` to have the object check whether any attached Joints or Rigidbody state lock the object's position. Under these circumstances, the object must choose a different grasp orientation solver to give intuitively correct behavior. Check [[ the API documentation on this method | TODO-Link-To-API ]] for more details.
 
-#### Option 2: Use the OnGraspedMovement callback
+### Option 2: Use the OnGraspedMovement callback
 
 When grasped, objects fire their OnGraspedMovement callback **right after the Interaction Engine moves them with the grasping controller**. That means you can take advantage of this callback to **modify the Rigidbody position and/or rotation** just before PhysX performs its physics update. Setting up this callback will look something like this:
 
@@ -90,7 +90,7 @@ private void onGraspedMovement(Vector3 presolvedPos, Quaternion presolvedRot,
 
 ```
 
-### Constraining an interaction object's position and rotation generally
+## Constraining an interaction object's position and rotation generally
 
 The principles explained above for constraining a **held** interaction object's position and rotation also apply to constraining the interaction object's position and rotation even when it is not held. Of course, Rigidbody Joints will work as expected.
 
@@ -123,7 +123,7 @@ private void applyXAxisWallConstraint() {
 
 ```
 
-### Applying forces to an interaction object
+## Applying forces to an interaction object
 
 If your interaction object is not actively being touched by an Interaction Hand or an Interaction VR Controller, you may apply forces to your Rigidbody using the standard API provided by Unity. However, when an object experiences external forces that press it into the user's controller or the user's hand, **the "soft contact" system provided by the Interaction Engine requires special knowledge of those external forces to properly account for them**. In any gameplay-critical circumstances involving forces of this nature, you should use the Forces API provided by interaction objects:
 
