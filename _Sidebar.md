@@ -17,9 +17,12 @@
 
 [API Documentation (FIXME)][doxygen]
 
-[Leap Motion Developer Site (FIXME)][devsite]
+[Leap Motion Developer Downloads][devsite]
+
+[Leap Motion Developer Forum][devforum]
 
 [[ Deprecated Modules | Deprecated-Modules ]]
 
-[devsite]: https://google.com
 [doxygen]: https://google.com
+[devsite]: https://developer.leapmotion.com/unity
+[devforum]: https://community.leapmotion.com/c/development
