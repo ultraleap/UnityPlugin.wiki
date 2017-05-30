@@ -1,6 +1,6 @@
 ## General instructions for upgrading to new module versions
 
-If your project only contains modules from June 1st, 2016 or onwards, the modules in your project can all be found under the following file structure:
+If your project only contains modules from June 1st, 2017 or onwards, the modules in your project can all be found under the following file structure:
 
 - Core: `Assets/LeapMotion/Core`
 - Modules: `Assets/LeapMotion/<module-name>`
