@@ -18,7 +18,7 @@ We have just given our graphics the ability to wrap textures onto their surface.
 
 At this point, you can create a bunch of different mesh graphics, each with a different mesh and a different texture.  
 
-![][Tutorial_LotsOfDifferentGraphics]
+![][Tutorial_LotsOfGraphics]
 
 The power of the graphic renderer, is that all of these objects are all drawn in *a single draw call*.  The renderer automatically combines the meshes into a single mesh, and atlases the textures so that they can all be drawn at once!  The workflow for you remains focused on graphics as an individual entity however, instead of part of a group, which allows for a much more intuitive workflow.
 
@@ -33,3 +33,11 @@ Head over to one of your graphics, and notice the button in the top right of the
 ![][Tutorial_MoveToDynamicGroup]
 
 This shows how it is possible for there to be multiple different rendering groups, even within the same hierarchy.  This allows you to group graphics by which features they need, whether that be textures, vertex colors, or transparency!
+
+[Tutorial_CreateBakedRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreateBakedRenderer.gif
+[Tutorial_AddCubeMeshGraphic]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddCubeMeshGraphic.gif
+[Tutorial_AddedATextureFeature]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddedATextureFeature.gif
+[Tutorial_AddingATexture]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddingATexture.gif
+[Tutorial_LotsOfGraphics]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_LotsOfGraphics.gif
+[Tutorial_CreateDynamicRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreateDynamicRenderer.gif
+[Tutorial_MoveToDynamicGroup]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_MoveToDynamicGroup.gif
