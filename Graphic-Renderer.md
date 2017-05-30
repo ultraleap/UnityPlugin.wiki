@@ -1,5 +1,3 @@
-# The Leap Graphic Renderer #
-
 Table Of Contents
 ----------
  - Overview (This document)
