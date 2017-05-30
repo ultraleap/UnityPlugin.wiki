@@ -1,6 +1,33 @@
-# Interaction Engine
+## page under construction
 
-**work in progress**
+## Hover, Touch, Grasp
+
+The Interaction Engine allows users to work with your VR application by interacting with *physical* or *pseudo-physical* objects. Whether a baseball, a [block][blocks], a virtual trackball, a button on an interface panel, or a hologram with more complex affordances, if there are objects in your application you need your user to be able to **hover near**, **touch**, or **grasp** in some way, the Interaction Engine can do some or all of that work for you.
+
+## Getting your hands dirty
+
+You can find latest stable Interaction Engine package [on our developer site][devsite].
+
+If you take a look at the examples that come with the package, you'll notice some common patterns that are good to follow when building things with the Interaction Engine.
+
+### The basic Components of interaction
+
+- [[ Interaction Behaviour | TODO-Link-To-API ]]: Requires a Rigidbody and a Collider. This is an object the user can interact with. You'll see this referred to as an "interaction object". It just means a GameObject with an InteractionBehaviour attached to it.
+- [[ Interaction Manager | TODO-Link-To-API ]]: This object receives FixedUpdate from Unity and then handles all the internal logic that makes interactions possible, including updating hand/controller data and interaction object data. **You need one of these in your scene for interaction objects to function.** A good place for it is right underneath your player's top-level camera rig object (the object you would move if you were to translate your player character).
+- [[ Interaction Controller | TODO-Link-To-API ]]: Interaction controllers are anything that interacts with interaction objects, whether by picking them up, touching them, hitting them, or just being near them. Technically speaking, this is an abstract type that can either actually be the [[ user's hand via the Interaction Hand component | TODO-Link-To-API ]] or a [[ VR Controller via the Interaction VR Controller component | TODO-Link-To-API ]], **each of which should sit beneath the Interaction Manager in the hierarchy.**
+
+### Physical by default
+
+When you add an InteractionBehaviour component to an object, a couple of things happen automatically:
+
+- If it didn't have one before, the object will gain a [Rigidbody][rigidbody] component with gravity enabled, making it a physically-simulated object governed by Unity's PhysX engine. If your object doesn't have a [Collider][collider], it will fall through the floor!
+- Assuming you have an Interaction Manager with one or more interaction controllers beneath it, you'll be able to pick up, poke, and smack the object with your hands or VR controller, just like Example 1.
+
+### 
+
+
+
+# Scrap Area (delete me)
 
 The Interaction Engine solves a few important problems that arise when building interactive experiences with hands:
 
@@ -41,11 +68,14 @@ The Interaction Engine provides two fundamental MonoBehaviour components that en
 
 ##### To see a simple example of the Interaction Engine in action
 
-- Go to `LeapMotion/Modules/Interaction/Examples/` and open one of the example scenes.
+- Go to `LeapMotion/Modules/InteractionEngine/Examples/` and open one of the example scenes.
 
 ##### To build a basic project with the Interaction Engine
 
 - Drag the LeapCameraRig prefab into your scene from `LeapMotion/Core/Prefabs/`.
 - **MORE STUFF TO COME**
 
-[devsite]: (FIXME) "Leap Motion Unity Developer site"
+[devsite]: https://developer.leapmotion.com/unity "Leap Motion Unity Developer site"
+[blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg&t=2s "Leap Motion Blocks demo"
+[rigidbody]: https://docs.unity3d.com/ScriptReference/Rigidbody.html
+[collider]: https://docs.unity3d.com/ScriptReference/Collider.html
