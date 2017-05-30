@@ -27,9 +27,9 @@ The first example in the Interaction Engine package showcases the default behavi
 
 Before scripting behavior with the Interaction Engine, you should know the basics of working with PhysX Rigidbodies in Unity. Most importantly, you should understand Unity's physics scripting execution order:
 
-1. **First, FixedUpdate (user physics logic)**
-2. **Then, PhysX updates Rigidbodies and resolves collisions)**
-3. **Finally, Update (user graphics logic)**
+1. FixedUpdate (user physics logic) **sometimes, but always with PhysX**
+2. PhysX updates Rigidbodies and resolves collisions **sometimes, but always with FixedUpdate**
+3. Update (user graphics logic) **once every frame**
 
 Source: [this helpful chart from Unity][unity script callback order], via [the execution order page][execution order].
 
