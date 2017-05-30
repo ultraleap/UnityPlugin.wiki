@@ -8,13 +8,13 @@ Core is the only dependency for any Module. If you are installing any Unity Modu
 
 Module folder structure was changed significantly in Core 4.1.7, to make future updates much less of a hassle. However, this means that if you are upgrading from a project containing Core 4.1.6 or earlier, Interaction Engine 0.3.1 or earlier, Hands 2.1.1 or earlier, or any of the UI Input, Attachments, or Detection Examples modules, you will need to take special care during the upgrade process to delete all old files before importing any new module. Check out our [[instructions for upgrading | upgrading]].
 
-## Supported Modules
+## Which modules are right for you?
 
 Choose a module to learn more about it.
 
 - **[[Core 4.1.7 | coreassets]]**
 
-  Leap Motion's Core Assets provide the foundation for VR applications with a minimal interface between Unity and the Leap Motion Controller and a collection of garbageless C# utilities. With Core, you can [[render a basic set of Leap hands | coreassets#renderhands]] or [[attach arbitrary objects to hand joints | coreassets#attachments]]. Even if you aren't using the Leap Motion Controller, you may enjoy our static Tween utility, Unity object utilities, or Query, our non-allocating LINQ implementation.
+  The dependency for all modules below, Leap Motion's Core Assets provide the foundation for VR applications with a minimal interface between Unity and the Leap Motion Controller and a collection of garbageless C# utilities. With Core, you can [[render a basic set of Leap hands | coreassets#renderhands]] or [[attach arbitrary objects to hand joints | coreassets#attachments]]. Even if you aren't using the Leap Motion Controller, you may enjoy our static Tween utility, Unity object utilities, or Query, our non-allocating LINQ implementation.
 
   - **[[Interaction Engine 1.0.0 | interactionengine]]**
 
