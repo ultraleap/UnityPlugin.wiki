@@ -1,6 +1,6 @@
 This getting started document aims to give you a basic understanding of how to use the graphic renderer.  To start, you want to create a new empty gameObject in your hierarchy, and attach the LeapGraphicRenderer component onto it.  The LeapGraphicRenderer is the main component that will manage all graphics that are attached to it.  Press the 'New Group' button and create a new Baked group.  This will create a new group that is capable of rendering graphics!  Because we selected the 'Baked' option when creating a new group, this group will use the Baked rendering method.  The group will show you all of the different options of the rendering method, as well as a list at the bottom to add features:
 
-![][Tutorial_CreateBakedRenderer]
+![][Tutorial_CreatingBakedRenderer]
 
 Now that we have a group, let's add some graphics to render!  Create a new empty gameObject as a child of the renderer object.  Then, add the LeapMeshGraphic component to it.  Assign a mesh (I like the cube to start!) to the mesh field.  Right away, you should see the cube appear in the scene view and the game view!
 
@@ -34,7 +34,7 @@ Head over to one of your graphics, and notice the button in the top right of the
 
 This shows how it is possible for there to be multiple different rendering groups, even within the same hierarchy.  This allows you to group graphics by which features they need, whether that be textures, vertex colors, or transparency!
 
-[Tutorial_CreateBakedRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreateBakedRenderer.gif
+[Tutorial_CreatingBakedRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreatingBakedRenderer.gif
 [Tutorial_AddCubeMeshGraphic]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddCubeMeshGraphic.gif
 [Tutorial_AddedATextureFeature]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddedATextureFeature.gif
 [Tutorial_AddingATexture]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddingATexture.gif
