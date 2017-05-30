@@ -12,6 +12,8 @@
     - [[Curved Spaces]]
     - [[Shader Variants]]
     - [[Writing Custom Shaders]]
+    - [[Common Gotchas]]
+    - [[FAQ]]
   - [[Hands Module | Hands-Module]]
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
