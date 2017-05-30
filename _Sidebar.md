@@ -3,7 +3,7 @@
 - [[Core Assets | Core-Assets]]
   - [[Interaction Engine | Interaction-Engine ]]
   - [[Graphic Renderer | Graphic-Renderer ]]
-    - [[Example Tutorial]]
+    - [[Getting Started Tutorial]]
     - [[Graphics]]
     - [[Graphical Features]]
     - [[Rendering Methods]]
