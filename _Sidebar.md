@@ -1,15 +1,17 @@
 [[Getting Started With Unity Modules | Home]]
 
-- [[Core Assets | Core-Assets]]
-  - [[Interaction Engine | Interaction-Engine ]]
-  - [[Graphic Renderer | Graphic-Renderer ]]
+- [[Core Assets]]
+  - [[Interaction Engine]]
+    - [[Getting Started | Getting-Started-Interaction-Engine]]
+    - [[Scripting Interaction Objects]]
+  - [[Graphic Renderer]]
     - [[Getting Started Tutorial]]
     - [[Graphics]]
     - [[Graphical Features]]
     - [[Rendering Methods]]
     - [[Curved Spaces]]
     - [[Writing Custom Shaders]]
-  - [[Hands Module | Hands-Module ]]
+  - [[Hands Module | Hands-Module]]
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
 
