@@ -1,4 +1,4 @@
-## Getting Started with Unity Modules
+# Getting Started with Unity Modules
 
 ### If you are starting a new project
 
