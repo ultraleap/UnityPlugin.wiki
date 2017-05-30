@@ -1,3 +1,5 @@
+## Getting Started with Unity Modules
+
 ### If you are starting a new project
 
 Core is the only dependency for any Module. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage].
@@ -7,6 +9,8 @@ Core is the only dependency for any Module. If you are installing any Unity Modu
 Module folder structure was changed significantly in Core 4.1.7, to make future updates much less of a hassle. However, this means that if you are upgrading from a project containing Core 4.1.6 or earlier, Interaction Engine 0.3.1 or earlier, Hands 2.1.1 or earlier, or any of the UI Input, Attachments, or Detection Examples modules, you will need to take special care during the upgrade process to delete all old files before importing any new module. Check out our [[instructions for upgrading | upgrading]].
 
 ### Supported Modules
+
+Choose a module to learn more about it.
 
 - [[Core 4.1.7 | coreassets]]
   - [[Interaction Engine 1.0.0 | interactionengine]]
