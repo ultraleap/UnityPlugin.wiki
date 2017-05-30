@@ -11,13 +11,13 @@
 
 The structure of a VR camera rig when using the Interaction Engine will generally look something like this in your Scene Hierarchy:
 ```
-- VR Camera Rig // no parent object, a child only of the 'root' of your scene hierarchy
+- VR Camera Rig  // no parent object, a child only of the 'root' of your scene hierarchy
   |
-  |- VR Camera Object // child of the rig object, this has the Camera component
+  |- VR Camera Object  // child of the rig object, this has the Camera component
   |
-  |- Interaction Manager // Have to have this in order for interactions to work!
-  |  |- Interaction Hand (Left) // Interaction controllers must be children of their Interaction Manager
-  |  '- Interaction Hand (Right)
+  |- Interaction Manager  // Have to have this in order for interactions to work!
+  |  |- Interaction Hand (Left)   // Interaction controllers must be children
+  |  '- Interaction Hand (Right)  // of their Interaction Manager.
   |
   '- Other Player-centric scripts will usually be sibling objects of the VR Camera Object,
      e.g. Leap's "AttachmentHands" script
@@ -72,6 +72,10 @@ The Interaction Callbacks example features a set of interaction objects that col
 ![][HandUIExample]
 
 Simple applications may want to place an interface directly attached to the user's hands so core functionalities are always within arm's reach. This example demonstrates that concept by animating one such interface into view when the user looks at their own palm (or the belly of their VR controller; this may be better mapped to a VR controller button!).
+
+## Building on Interaction Objects with Anchors
+
+## Dynamic Interfaces: Interaction Objects, AttachmentHands, Anchors
 
 # What now?
 
