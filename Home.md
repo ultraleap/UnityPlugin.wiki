@@ -8,6 +8,10 @@ Core is the only dependency for any Module. If you are installing any Unity Modu
 
 Module folder structure was changed significantly in Core 4.1.7, to make future updates much less of a hassle. However, this means that if you are upgrading from a project containing Core 4.1.6 or earlier, Interaction Engine 0.3.1 or earlier, Hands 2.1.1 or earlier, or any of the UI Input, Attachments, or Detection Examples modules, you will need to take special care during the upgrade process to delete all old files before importing any new module. Check out our [[instructions for upgrading | Upgrading-Unity-Modules]].
 
+## Looking for the API docs?
+
+Unity Modules are generally well-documented! If you're looking for more granular details on Core or any module, don't hesitate to dive into our [Doxygen-generated API documentation for the whole Unity Modules codebase]. **Coming Soon!**
+
 ## Which modules are right for you?
 
 Choose a module to learn more about it.
