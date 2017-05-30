@@ -10,6 +10,7 @@
     - [[Graphical Features]]
     - [[Rendering Methods]]
     - [[Curved Spaces]]
+    - [[Shader Variants]]
     - [[Writing Custom Shaders]]
   - [[Hands Module | Hands-Module]]
 
