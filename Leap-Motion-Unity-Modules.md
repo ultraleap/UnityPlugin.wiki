@@ -13,9 +13,9 @@ Module folder structure was changed significantly in Core 4.1.7, to make future 
   - [[Graphic Renderer 0.1.0 | graphicrenderer]]
   - [[Hands Module 2.1.1 | handsmodule]]
   
-  - [[_Interaction Engine 0.3.1 (compatibility release, deprecated)_ | interactionenginebeta]]
-  - [[_UI Input Module X.Y.Z (deprecated)_ | uiinputmodule]]
-  - [[_Attachments Module X.Y.Z (deprecated)_ | attachmentsmodule]]
-  - [[_Detection Examples 1.0.3 (deprecated)_ | detectionexamples]]
+  - _[[Interaction Engine 0.3.1 (compatibility release, deprecated) | interactionenginebeta]]_
+  - _[[UI Input Module X.Y.Z (deprecated) | uiinputmodule]]_
+  - _[[Attachments Module X.Y.Z (deprecated) | attachmentsmodule]]_
+  - _[[Detection Examples 1.0.3 (deprecated) | detectionexamples]]_
 
 [devpage]: https://developer.leapmotion.com/unity/
