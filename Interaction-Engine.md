@@ -21,7 +21,7 @@ When you add an InteractionBehaviour component to an object, a couple of things 
 
 The first example in the Interaction Engine package showcases the default behavior of a handful of different objects when they first become interaction objects.
 
-## Getting your hands dirty
+## Get your hands dirty
 
 When you're ready to begin building your VR application with the Interaction Engine, these documents will be helpful:
 
