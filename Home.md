@@ -32,7 +32,7 @@ Choose a module to learn more about it.
     
     The tools you need to rig your 3D hand assets to work with Leap hands, including the powerful [[auto-rigging tool | handsmodule#autorigging ]].
 
-## Deprecated Modules
+## Deprecated modules
 
 These modules are currently compatible as of Core 4.1.7, but may become unsupported in the future.
   
