@@ -24,7 +24,7 @@ Choose a module to learn more about it.
 
     Designed to address the needs of mobile rendering platforms and the ergonomics of personal VR/AR interfaces, the Graphic Renderer allows you to render an entire **curved**, **3D**, **dynamic** interface in 1-3 draw calls. The Graphic Renderer can be used in tandem with the Interaction Engine; see [[ our integration page | combining-ie-and-gr]] on the subject, which includes an example project.
 
-  - [[Hands Module 2.1.1 | handsmodule]]
+  - **[[Hands Module 2.1.1 | handsmodule]]**
     
     The tools you need to rig your 3D hand assets to work with Leap hands, including the powerful [[auto-rigging tool | handsmodule#autorigging ]].
 
