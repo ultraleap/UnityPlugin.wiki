@@ -2,7 +2,7 @@
 
 - [[Core Assets]]
   - [[Interaction Engine]]
-    - [[Getting Started | Getting-Started-Interaction-Engine]]
+    - [[Getting Started | Getting-Started-(Interaction-Engine)]]
     - [[Scripting Interaction Objects]]
   - [[Graphic Renderer]]
     - [[Getting Started Tutorial]]
