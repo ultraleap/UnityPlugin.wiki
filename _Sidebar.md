@@ -3,6 +3,7 @@
 - [[Core Assets | Core-Assets]]
   - [[Interaction Engine | Interaction-Engine ]]
   - [[Graphic Renderer | Graphic-Renderer ]]
+    - [[Example Tutorial]]
   - [[Hands Module | Hands-Module ]]
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
