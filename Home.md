@@ -53,5 +53,5 @@ These modules are currently compatible as of Core 4.1.7, but may become unsuppor
   Utility scripts in Core (since 4.1.7) largely reproduce the functionality contained in this module.
 
 [devpage]: https://developer.leapmotion.com/unity/
-devforum: https://community.leapmotion.com/c/development
+[devforum]: https://community.leapmotion.com/c/development
 [Blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg
