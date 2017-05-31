@@ -87,6 +87,6 @@ InteractionButtons and InteractionSliders are useful on their own, but they beco
 
 # What now?
 
-Take a look at our tips for [[scripting using interaction objects | Scripting-Interaction-Objects]] if you're ready to start coding but aren't sure about the InteractionBehaviour API or you're not totally sure you're familiar with the nuances of scripting around Unity's physics engine.
+Take a look at our tips for [[scripting using interaction objects | Scripting-Interaction-Objects]] if you're ready to start coding but aren't sure about the InteractionBehaviour API or if you don't feel familiar with the nuances of working with Unity's physics engine.
 
 [devsite]: https://developer.leapmotion.com/unity
