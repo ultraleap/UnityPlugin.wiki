@@ -29,6 +29,8 @@ When you're ready to begin building your VR application with the Interaction Eng
 
 - **[[ Scripting Interaction Objects | Scripting-Interaction-Objects ]]**, a basic primer for working with PhysX objects in Unity and examples for scripting common behaviors.
 
+- **[[ Interactions In-Depth | Interactions-In---Depth ]]**, a deeper look at the fundamental interaction types supported by the Interaction Engine (hover, contact, grasping) and what you need to know if you're looking to customize their behavior for your application.
+
 [devsite]: https://developer.leapmotion.com/unity "Leap Motion Unity Developer site"
 [blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg&t=1m11s "Leap Motion Blocks demo"
 [rigidbody]: https://docs.unity3d.com/ScriptReference/Rigidbody.html
