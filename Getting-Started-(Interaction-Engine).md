@@ -19,8 +19,8 @@ The structure of a VR camera rig when using the Interaction Engine will generall
   |  |- Interaction Hand (Left)   // Interaction controllers must be children
   |  '- Interaction Hand (Right)  // of their Interaction Manager.
   |
-  '- Other Player-centric scripts will usually be sibling objects of the VR Camera Object,
-     e.g. Leap's "AttachmentHands" script
+  '- Other Player-centric scripts will usually be sibling objects of the VR Camera
+     Object, e.g. Leap's "AttachmentHands" script
 ```
 
 If you're looking to add a VR camera rig to your scene, you can follow these steps:
