@@ -54,5 +54,5 @@ Unlike the cylindrical space, the spherical space has singularities at the north
 [CurvedSpaces_04]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_04.gif
 [Rectilinear]: https://en.wikipedia.org/wiki/Regular_grid#Rectilinear_grid
 [Map Projection]: https://en.wikipedia.org/wiki/Map_projection
-[CurvedSpace_Cylindrical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpace_Cylindrical.gif
-[CurvedSpace_Spherical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpace_Spherical.gif
+[CurvedSpace_Cylindrical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_Cylindrical.gif
+[CurvedSpace_Spherical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_Spherical.gif
