@@ -43,7 +43,7 @@ The examples folder (`LeapMotion/Modules/Interaction/Examples`) contains a serie
 
 Examples 1 through 5 can be played using Leap hands via the Leap Motion Controller or using any VR controller that Unity provides built-in support for, such as Oculus Touch controllers or Vive controllers. Example 6 is designed to work for Leap hands only for the sake of scene simplicity, but it may be converted to work with InteractionVRController components instead of InteractionHand components -- an exercise left for the reader!
 
-## Interaction Objects 101
+## Example 1: Interaction Objects 101
 
 ![][InteractionObjectsExample]
 
@@ -53,7 +53,7 @@ Reach out with your hands or your VR controller and play around with the objects
 
 On the right side of this scene are floating objects that have been marked **kinematic** and that have `ignoreGrasping` and `ignoreContact` set to `true` on their InteractionBehaviours. These objects have a simple script attached to them that causes them to glow when hands are nearby -- but due to their interaction settings, they will only receive hover information, and cannot be grasped. Note that Rigidbodies collide against these objects even though they have `ignoreContact` set to true -- this setting applies only against interaction controllers, not for arbitrary Rigidbodies.
 
-## Basic UI in the Interaction Engine
+## Example 2: Basic UI in the Interaction Engine
 
 ![][BasicUIExample]
 
@@ -61,25 +61,25 @@ Interacting with interface elements is a very particular _kind_ of interaction, 
 
 Try manipulating this interface in various ways, including ways that it doesn't expect to be used. You should find that even clumsy users will be able to push only one button at a time: Fundamentally, **user interfaces in the Interaction Engine only allow the 'primary hovered' interaction object to be manipulated or triggered at any one time**. This is a soft constraint; primary hover data is exposed through the InteractionBehaviour API for any and all interaction objects for which **hovering** is enabled, and the InteractionButton script enforces the constraint by disabling contact when it is not 'the primary hover' of an interaction controller.
 
-## Interaction Callbacks for Handle-type Interfaces
+## Example 3: Interaction Callbacks for Handle-type Interfaces
 
 ![][InteractionCallbacksExample]
 
 The Interaction Callbacks example features a set of interaction objects that collectively form a basic Transform Tool the user may use at runtime to manipulate the position and rotation of an object. These interaction objects ignore contact, reacting only to grasping controllers and controller proximity through hovering. Instead of allowing themselves to be moved directly by grasping hands, these objects report information to their managing TransformTool object, which orchestrates the overall motion of the target object and each handle at the end of every frame.
 
-## Attaching Interfaces to the User's Hand
+## Example 4: Attaching Interfaces to the User's Hand
 
 ![][HandUIExample]
 
 Simple applications may want to place an interface directly attached to the user's hands so core functionalities are always within arm's reach. This example demonstrates that concept by animating one such interface into view when the user looks at their own palm (or the belly of their VR controller; this may be better mapped to a VR controller button!).
 
-## Building on Interaction Objects with Anchors
+## Example 5: Building on Interaction Objects with Anchors
 
 ![][AnchorsExample]
 
 The AnchorableBehaviour, Anchor, and AnchorGroup components constitute an optional set of scripts that are included with the Interaction Engine that build on the basic interactivity afforded by interaction objects. This example demonstrates all three of these components. AnchorableBehaviours integrate well with InteractionBehaviour components (they are designed to sit on the same GameObject) and allow an interaction object to be placed in Anchor points that can be defined anywhere in your scene.
 
-## Dynamic Interfaces: Interaction Objects, AttachmentHands, and Anchors
+## Example 6: Dynamic Interfaces: Interaction Objects, AttachmentHands, and Anchors
 
 ![][DynamicUIExample]
 
@@ -96,3 +96,4 @@ Take a look at our tips for [[scripting using interaction objects | Scripting-In
 [InteractionCallbacksExample]: https://lh5.googleusercontent.com/Z6nUSUn8ExSYOzEsjXgaU7n4f8dHTJM_PcBRAmZm9TavwRE-K1_Jh61iCYZU-fsxU5uEW_xj3NEp1Yc=w1517-h811
 [HandUIExample]: https://lh3.googleusercontent.com/gQQ_DbL7bNsywT8pbxJmZP3Jt7LDKLV2kmmPwmeVvHVRmmLTY6lVlNT09f6g9KCdxtQWIQbrOnV_CjY=w1517-h811
 [AnchorsExample]: https://lh4.googleusercontent.com/eeKHg97VSGpE-H9E-k1FuwrQKzr8t3iMAc9-i89aF5x3CAKFj-PaSzV0KnfZ_9he7xlFXaazCfPMHBg=w1517-h811
+[DynamicUIExample]: https://drive.google.com/a/ocuspec.com/file/d/0B_w9_hQJupIYTzhnZ3NkVHB1MUU/view?usp=sharing
