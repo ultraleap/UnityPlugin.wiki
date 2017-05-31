@@ -4,6 +4,7 @@
   - [[Interaction Engine]]
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
     - [[Scripting Interaction Objects]]
+    - [[Interactions In‑Depth]]
   - [[Graphic Renderer]]
     - [[Getting Started Tutorial]]
     - [[Graphics]]
