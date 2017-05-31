@@ -94,3 +94,4 @@ Take a look at our tips for [[scripting using interaction objects | Scripting-In
 [InteractionObjectsExample]: http://oi164.photobucket.com/albums/u33/omegakyogre/InteractionObjects_zpswr3mbeuy.gif
 [BasicUIExample]: http://oi164.photobucket.com/albums/u33/omegakyogre/BasicUIExample_zpsvu8ow9od.gif
 [InteractionCallbacksExample]: https://lh5.googleusercontent.com/Z6nUSUn8ExSYOzEsjXgaU7n4f8dHTJM_PcBRAmZm9TavwRE-K1_Jh61iCYZU-fsxU5uEW_xj3NEp1Yc=w1517-h811
+[HandUIExample]: https://lh3.googleusercontent.com/gQQ_DbL7bNsywT8pbxJmZP3Jt7LDKLV2kmmPwmeVvHVRmmLTY6lVlNT09f6g9KCdxtQWIQbrOnV_CjY=w1517-h811
