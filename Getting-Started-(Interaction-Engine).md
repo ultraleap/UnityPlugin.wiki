@@ -96,4 +96,4 @@ Take a look at our tips for [[scripting using interaction objects | Scripting-In
 [InteractionCallbacksExample]: https://lh5.googleusercontent.com/Z6nUSUn8ExSYOzEsjXgaU7n4f8dHTJM_PcBRAmZm9TavwRE-K1_Jh61iCYZU-fsxU5uEW_xj3NEp1Yc=w1517-h811
 [HandUIExample]: https://lh3.googleusercontent.com/gQQ_DbL7bNsywT8pbxJmZP3Jt7LDKLV2kmmPwmeVvHVRmmLTY6lVlNT09f6g9KCdxtQWIQbrOnV_CjY=w1517-h811
 [AnchorsExample]: https://lh4.googleusercontent.com/eeKHg97VSGpE-H9E-k1FuwrQKzr8t3iMAc9-i89aF5x3CAKFj-PaSzV0KnfZ_9he7xlFXaazCfPMHBg=w1517-h811
-[DynamicUIExample]: https://drive.google.com/a/ocuspec.com/file/d/0B_w9_hQJupIYTzhnZ3NkVHB1MUU/view?usp=sharing
+[DynamicUIExample]: https://lh3.googleusercontent.com/4UfF3JyzaMQnQ8tYheMFwlBsuIz1lNzxgUj82pWuUq2ScKpr8tY0n4UuebulshyhvGrAz2ArMwKCph4=w1517-h811
