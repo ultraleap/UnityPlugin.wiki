@@ -57,7 +57,7 @@ On the right side of this scene are floating objects that have been marked **kin
 
 ![][BasicUIExample]
 
-Interacting with interface elements is a very particular _kind_ of interaction, but in VR, we find these interactions to make the most sense to users when they are provided physical metaphors and familiar mechanisms. Thus, we've built a small set (that will continue to grow!) of fine-tuned InteractionBehaviours that deal with this extremely common use-case: The InteractionButton, and the InteractionSlider.
+Interacting with interface elements is a very particular _kind_ of interaction, but in VR, we find these interactions to make the most sense to users when they are provided physical metaphors and familiar mechanisms. Thus, we've built a small set of fine-tuned InteractionBehaviours (that will continue to grow!) that deal with this extremely common use-case: The InteractionButton, and the InteractionSlider.
 
 Try manipulating this interface in various ways, including ways that it doesn't expect to be used. You should find that even clumsy users will be able to push only one button at a time: Fundamentally, **user interfaces in the Interaction Engine only allow the 'primary hovered' interaction object to be manipulated or triggered at any one time**. This is a soft constraint; primary hover data is exposed through the InteractionBehaviour API for any and all interaction objects for which **hovering** is enabled, and the InteractionButton script enforces the constraint by disabling contact when it is not 'the primary hover' of an interaction controller.
 
