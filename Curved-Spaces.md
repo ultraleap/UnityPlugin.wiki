@@ -28,6 +28,7 @@ Rectilinear Space
 
 Cylindrical Space
 -----------------
+![][CurvedSpace_Cylindrical]
 The cylindrical space component is one of the two space components that comes pre-packaged in UnityModules.  This component can be considered to "re-map* the X, Y and Z components of the objects rectilinear positions:
 
  - `X` - Becomes the *angle* around the vertical axis that the object is rotated.
@@ -38,6 +39,7 @@ When using a cylindrical space, if you move an object along the X axis in rectil
 
 Spherical Space
 ---------------
+![][CurvedSpace_Spherical]
 The spherical space component is the other pre-packaged space component in UnityModules.  This component is very similar to the cylindrical space component, but instead of mapping the rectilinear space onto a cylinder, it maps it onto a sphere:
 
  - `X` - Becomes the angle around the vertical axis that defines a point on a sphere (using Euler angles)
@@ -52,3 +54,5 @@ Unlike the cylindrical space, the spherical space has singularities at the north
 [CurvedSpaces_04]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_04.gif
 [Rectilinear]: https://en.wikipedia.org/wiki/Regular_grid#Rectilinear_grid
 [Map Projection]: https://en.wikipedia.org/wiki/Map_projection
+[CurvedSpace_Cylindrical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpace_Cylindrical.gif
+[CurvedSpace_Spherical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpace_Spherical.gif
