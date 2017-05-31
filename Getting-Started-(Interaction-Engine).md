@@ -75,7 +75,15 @@ Simple applications may want to place an interface directly attached to the user
 
 ## Building on Interaction Objects with Anchors
 
-## Dynamic Interfaces: Interaction Objects, AttachmentHands, Anchors
+![][AnchorsExample]
+
+The AnchorableBehaviour, Anchor, and AnchorGroup components constitute an optional set of scripts that are included with the Interaction Engine that build on the basic interactivity afforded by interaction objects. This example demonstrates all three of these components. AnchorableBehaviours integrate well with InteractionBehaviour components (they are designed to sit on the same GameObject) and allow an interaction object to be placed in Anchor points that can be defined anywhere in your scene.
+
+## Dynamic Interfaces: Interaction Objects, AttachmentHands, and Anchors
+
+![][DynamicUIExample]
+
+InteractionButtons and InteractionSliders are useful on their own, but they become truly powerful tools in your UI toolkit when combined with Anchors, and Core utilities like the AttachmentHands and the Tween library to allow the user to carry around entire physical interfaces on their person in VR. This example combines all of these components to demonstrate using the Interaction Engine to build a set of portable VR interfaces.
 
 # What now?
 
