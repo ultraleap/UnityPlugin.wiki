@@ -4,9 +4,33 @@
   - Components, prefabs
 - Lightweight utilities for a better Unity development experience, VR or otherwise
 
-# Choose your adventure
+# Setting up your development environment
 
-- **[[Getting Started with Core | Getting-Started-with-Core]]**
+## The Leap service
+
+## Developing for VR
+
+# The core Leap components
+
+## LeapServiceProvider
+
+## LeapHandController
+
+## Your VR Camera Rig
+
+LMHeadMountedRig
+
+# The core Leap hands
+
+## Rigged Hands
+
+## Attachment Hands
+
+## Capsule Hands
+
+## Custom hands
+
+# Choose your adventure
 
 - **[[Core Hand Utilities | Core-Hand-Utilities]]**
 
