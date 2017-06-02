@@ -91,9 +91,9 @@ Take a look at our tips for [[scripting using interaction objects | Scripting-In
 
 [devsite]: https://developer.leapmotion.com/unity
 
-[InteractionObjectsExample]: http://oi164.photobucket.com/albums/u33/omegakyogre/InteractionObjects_zpswr3mbeuy.gif
-[BasicUIExample]: http://oi164.photobucket.com/albums/u33/omegakyogre/BasicUIExample_zpsvu8ow9od.gif
-[InteractionCallbacksExample]: https://lh5.googleusercontent.com/Z6nUSUn8ExSYOzEsjXgaU7n4f8dHTJM_PcBRAmZm9TavwRE-K1_Jh61iCYZU-fsxU5uEW_xj3NEp1Yc=w1517-h811
-[HandUIExample]: https://lh3.googleusercontent.com/gQQ_DbL7bNsywT8pbxJmZP3Jt7LDKLV2kmmPwmeVvHVRmmLTY6lVlNT09f6g9KCdxtQWIQbrOnV_CjY=w1517-h811
-[AnchorsExample]: https://lh4.googleusercontent.com/eeKHg97VSGpE-H9E-k1FuwrQKzr8t3iMAc9-i89aF5x3CAKFj-PaSzV0KnfZ_9he7xlFXaazCfPMHBg=w1517-h811
-[DynamicUIExample]: https://lh3.googleusercontent.com/4UfF3JyzaMQnQ8tYheMFwlBsuIz1lNzxgUj82pWuUq2ScKpr8tY0n4UuebulshyhvGrAz2ArMwKCph4=w1517-h811
+[InteractionObjectsExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/InteractionObjectsExample.gif
+[BasicUIExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/BasicUIExample.gif
+[InteractionCallbacksExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/InteractionCallbacksExample.gif
+[HandUIExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/HandUIExample.gif
+[AnchorsExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/AnchorsExample.gif
+[DynamicUIExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/DynamicUIExample.gif
