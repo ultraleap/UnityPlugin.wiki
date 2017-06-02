@@ -28,6 +28,18 @@ For more details on upgrading modules, or if your project already contains older
 
 Unity Modules are generally well-documented! If you're looking for more granular details on Core or any module, don't hesitate to dive into our [Doxygen-generated API documentation for the whole Unity Modules codebase]. **Coming Soon!**
 
+## Troubleshooting
+
+If you're not seeing hands in your Unity application:
+
+- If you aren't using a custom camera rig, make sure you have the LMHeadMountedRig (VR rig) prefab or the LeapHandController (desktop-mounted controller) prefab in your scene.
+
+- If you're using a custom camera or controller rig, check your application's scene hierarchy while your hand is in front of the sensor. Make sure the hand isn't simply being rendered in the wrong place relative to your camera. Additionally, double-check you have your rig [[set up correctly | Building-a-Custom-VR-Rig]].
+
+- Check the Leap Motion icon in your task bar, which you'll have if you've installed the service from the [developer SDK][devsdk] for your platform. . If it's dark, the Leap service isn't sending any data. Double-check your Leap Motion hardware is plugged in, and check that the Leap Motion service is running.
+
+- Open the Leap Motion Visualizer from the right-click menu of the Leap Motion icon in your task bar. If you see hands in the Visualizer, the problem is mostly likely somewhere in Unity; otherwise, the problem is outside Unity.
+
 ## Questions not answered here?
 
 Hop on over to [the developer forum][devforum] and post your question! We'll see how we can help.
@@ -46,12 +58,13 @@ These modules are currently compatible as of Core 4.1.7, but may become unsuppor
 
 - _[[Attachments Module 1.0.4 (deprecated) | Attachments-Module]]_
 
-  The latest version of Core (since 4.1.7) contains an AttachmentHands.cs script that reproduces the functionality of the Attachment Module hands with a more intuitive inspector interface.
+  The latest version of Core (since 4.1.7) contains an AttachmentHands.cs script that reproduces the functionality of the Attachment Module hands with a customized inspector interface. Attachment Hands as a concept has migrated to Core to satisfy dependencies for other Modules and examples.
 
 - _[[Detection Examples 1.0.3 (deprecated) | Detection-Examples-Module]]_
 
-  Utility scripts in Core (since 4.1.7) largely reproduce the functionality contained in this module.
+  The examples in this module demonstrate scripts in Core that have been deprecated and removed in a future Core release, since most of their functionalities have been superseded by more recent Modules or Core features.
 
-[devpage]: https://developer.leapmotion.com/unity/
-[devforum]: https://community.leapmotion.com/c/development
-[Blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg
+[devpage]: https://developer.leapmotion.com/unity/ "Leap Motion Unity Developer Page"
+[devforum]: https://community.leapmotion.com/c/development "Leap Motion Developer Forums"
+[devsdk]: https://developer.leapmotion.com/get-started/ "Leap Motion Developer SDK"
+[Blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg "Leap Motion Blocks Demo"
