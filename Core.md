@@ -1,32 +1,12 @@
-# Setting up your development environment
+# What's in it?
 
-## The Leap service
+- What you need to get hands up and running with hands
+  - Components, prefabs
+- Lightweight utilities for a better Unity development experience, VR or otherwise
 
-## Developing for VR
+# Choose your adventure
 
-# The core Leap components
-
-## LeapServiceProvider
-
-## LeapHandController
-
-## Your VR Camera Rig
-
-LMHeadMountedRig
-
-# The core Leap hands
-
-## Rigged Hands
-
-## Attachment Hands
-
-## Capsule Hands
-
-## Custom hands
-
-# What's next?
-
-
+- **[[Getting Started with Core | Getting-Started-with-Core]]**
 
 - **[[Core Hand Utilities | Core-Hand-Utilities]]**
 
