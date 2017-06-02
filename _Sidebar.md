@@ -1,9 +1,10 @@
 [[Getting Started With Unity Modules | Home]]
 
-- [[Core]]
-  - [[A VR Camera Rig]]
-  - [[The Service Provider]]
-- [[Modules]]
+- **Core**
+  - [[Getting Started | Getting-Started-with-Core]]
+  - [[Hand Utilities]]
+  - [[General Utilities | General-Utilities-in-Core]]
+- **Modules**
   - [[Interaction Engine]]
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
     - [[Scripting Interaction Objects]]
