@@ -4,11 +4,11 @@
   - [[Hand Utilities]]
   - [[General Utilities | General-Utilities-in-Core]]
 - **Modules**
-  - [[Interaction Engine]]
+  - **[[Interaction Engine]]**
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
     - [[Scripting Interaction Objects]]
     - [[Interactions In‑Depth]]
-  - [[Graphic Renderer]]
+  - **[[Graphic Renderer]]**
     - [[Getting Started Tutorial]]
     - [[Graphics]]
     - [[Graphical Features]]
