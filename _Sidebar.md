@@ -1,7 +1,6 @@
 [[Getting Started With Unity Modules | Home]]
 
-- **Core**
-  - [[Getting Started | Getting-Started-with-Core]]
+- **[[Core]]**
   - [[Hand Utilities]]
   - [[General Utilities | General-Utilities-in-Core]]
 - **Modules**
