@@ -8,7 +8,7 @@ For more details on upgrading modules, or if your project already contains older
 
 ## Which modules are right for you?
 
-- **[[Core 4.1.7 | Core-Assets]]**
+- **[[Core 4.1.7 | Core]]**
 
   The dependency for all modules below, Leap Motion's Core Assets provide the foundation for VR applications with a minimal interface between Unity and the Leap Motion Controller and a collection of garbageless C# utilities. With Core, you can [[render a basic set of Leap hands | Core-Assets#renderhands]] or [[attach arbitrary objects to hand joints | Core-Assets#attachments]]. Even if you aren't using the Leap Motion Controller, you may enjoy our static Tween utility, Unity object utilities, or Query, our non-allocating LINQ implementation.
 
