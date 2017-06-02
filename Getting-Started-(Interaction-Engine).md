@@ -1,13 +1,13 @@
 ### The Interaction Engine requires Unity 5.6 or later.
 
-# Import Core and the Interaction Engine into your Unity project
+## Import Core and the Interaction Engine into your Unity project
 
 - Download the latest Core package from [our developer site][devsite].
 - Download the latest Interaction Engine package from [our developer site][devsite].
 - Import both packages. To import a `.unitypackage` file, double-click on it while your project is open, or go to `Assets -> Import Package...` and choose the package.
 - If you see errors, make sure your project has the latest version of Core (one section up), and that your project was opened using Unity 5.6 or later.
 
-# Get to know your VR camera rig
+## Get to know your VR camera rig
 
 The structure of a VR camera rig when using the Interaction Engine will generally look something like this in your Scene Hierarchy:
 ```
