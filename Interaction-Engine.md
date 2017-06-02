@@ -25,7 +25,7 @@ The first example in the Interaction Engine package showcases the default behavi
 
 When you're ready to begin building your VR application with the Interaction Engine, these documents will be helpful:
 
-- **[[ Getting Started | Getting-Started-(Interaction-Engine) ]]**, a tutorial that will walk you through putting together a basic physics-sandbox and physical-UI application.
+- **[[ Getting Started | Getting-Started-(Interaction-Engine) ]]**, a guide that will show you the basics and what's possible with the Interaction Engine, through the examples that come with the package.
 
 - **[[ Scripting Interaction Objects | Scripting-Interaction-Objects ]]**, a basic primer for working with PhysX objects in Unity and examples for scripting common behaviors.
 
