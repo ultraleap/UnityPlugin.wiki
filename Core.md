@@ -35,6 +35,8 @@ The **LeapHandController** prefab contains all three of these components linked 
 
 ### Developing for VR
 
+![][BasicVRRig]
+
 The **LMHeadMountedRig** prefab is a ready-made VR rig to get you started building a VR application. It consists of the following structure:
 
 - **LMHeadMountedRig** is the root object. This is the Transform you should manipulate if you want to move your player in the VR space (but you should be wary of motion sickness). This object contains the _optional_ VRHeightOffset script by default, which offers a simple way to tune the starting height of your application depending on whether it is running on an Oculus Rift, Vive, or other headset.
@@ -44,13 +46,19 @@ The **LMHeadMountedRig** prefab is a ready-made VR rig to get you started buildi
   - **HandModels** is a sibling of the CenterEyeAnchor object and is the parent object for all of your HandModels, such as Capsule Hands and Rigged Hands. These objects are automatically enabled and disabled by the LeapHandController based on the tracking state of hands in the controller's view.
   - Any other player-centric objects, such as the Attachment Hands object, can reside as children of the camera rig object.
 
-## The core Leap hands
+## Leap hands: The basic set
 
-- **Rigged Hands**
+### Rigged Hands
 
-- **Attachment Hands**
+![][RiggedHands]
 
-- **Capsule Hands**
+### Attachment Hands
+
+![][AttachmentHands]
+
+### Capsule Hands
+
+![][CapsuleHands]
 
 ### Custom hands
 
@@ -61,3 +69,8 @@ The **LMHeadMountedRig** prefab is a ready-made VR rig to get you started buildi
 - **[[Useful Utilities in Core | Useful-Utilities-in-Core]]**
 
 [devsdk]: https://developer.leapmotion.com/get-started/ "Get Started with the Leap Motion SDK"
+[BasicVRRig]: http://blog.leapmotion.com/wp-content/uploads/2017/06/BasicVRRig.png
+
+[RiggedHands]: http://blog.leapmotion.com/wp-content/uploads/2017/06/RiggedHands.png
+[AttachmentHands]: http://blog.leapmotion.com/wp-content/uploads/2017/06/AttachmentHands.png
+[CapsuleHands]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CapsuleHands.png
