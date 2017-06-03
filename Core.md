@@ -7,7 +7,7 @@
   Create a new scene and drag in the LMHeadMountedRig prefab to have a working VR rig and Leap hands right away, or drag in the LeapHandController prefab to work with a desktop-mounted Leap Motion Controller.
 
 - **Lightweight utilities for a better Unity development experience, VR or otherwise.**
-  These utilities support our Modules and, optionally, your own application: A garbageless LINQ implementation, common data structures, and a simple tweening library, to name a few. Utilizing non-allocating libraries is crucial for VR development, where garbage collection means dropping frames and sickening your users; so our libraries generally eschew implicit allocation in any form.
+  These utilities support our Modules and, optionally, your own application: It contains a garbageless LINQ implementation, common data structures, and a simple tweening library, to name a few of the included utilities. Utilizing non-allocating libraries is crucial for VR development, where garbage collection means dropping frames and sickening your users; so our libraries generally eschew implicit allocation in any form.
 
 ## Setting up your development environment
 
