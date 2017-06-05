@@ -20,5 +20,7 @@ The next area is the area where you define your shader properties.  Things like 
  - `DEFINE_FLOAT4x4_CHANNEL(_ChannelName);` - Define a `float4x4` channel with the name `_ChannelName`.
 
 You can access custom channels from within the *vertex shader only* using the syntax:
+
     float perGraphicValue = getChannel(_ChannelName);
+
 The syntax is the same for all channel types, just make sure that the destination variable matches the channel type!
