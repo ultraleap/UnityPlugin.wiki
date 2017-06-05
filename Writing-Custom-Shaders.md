@@ -51,3 +51,4 @@ The notable elements of the vertex shader include:
  - `BEGIN_V2F` - This macro must always be included at the top of your vertex shader.
  - `APPLY_BAKED_GRAPHICS` - This macro applies all of the transformations of your rendering method.  For the baked renderer the macro is `APPLY_BAKED_GRAPHICS` and for the dynamic renderer it is `APPLY_DYNAMIC_GRAPHICS`.  This macro takes in the appdata struct and fills the output struct with the correct data.
 
+Anywhere inside of the vertex shader (but always *after* BEGIN_V2F) you can use the `getChannel` command to access custom channel data.  You are free to modify the input struct before the `APPLY_GRAPHICS` macro, or modify the output struct after the macro.  Since the macro is what applies the curved space (along with all other features) modifying vertex data before the macro will do the modifications in rectilinear space, and doing them after will do the modifications in curved space.
