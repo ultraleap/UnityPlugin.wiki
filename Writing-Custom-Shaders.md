@@ -21,6 +21,8 @@ The next area is the area where you define your shader properties.  Things like 
 
 You can access custom channels from within the *vertex shader only* using the syntax:
 
-    float perGraphicValue = getChannel(_ChannelName);
+    float perGraphicFloat = getChannel(_ChannelName);
+    float4 perGraphicVector = getChannel(_ChannelName);
+    float4x4 perGraphicMatrix = getChannel(_ChannelName);
 
 The syntax is the same for all channel types, just make sure that the destination variable matches the channel type!
