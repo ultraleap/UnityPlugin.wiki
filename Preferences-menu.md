@@ -9,6 +9,6 @@ The Graphic Renderer module has some global preferences that can be configured b
 
 [preferences]: https://docs.unity3d.com/Manual/Preferences.html
 [leap graphics preferences]: wow.com
-[variants enabled]: wow.com
+[variants enabled]: https://github.com/leapmotion/UnityModules/wiki/Shader-Variants
 [writing your own shaders]: wow.com
-[shader variants]: wow.com
+[shader variants]: https://github.com/leapmotion/UnityModules/wiki/Shader-Variants
