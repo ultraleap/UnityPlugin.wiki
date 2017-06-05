@@ -35,13 +35,13 @@ The vertex shader
 
 The vertex shader will look mostly the same, but will include a number of macros.
 
-  v2f_graphic_baked vert (appdata_graphic_baked v) {
-    BEGIN_V2F(v);
+    v2f_graphic_baked vert (appdata_graphic_baked v) {
+      BEGIN_V2F(v);
 
-    v2f_graphic_baked o;
-    APPLY_BAKED_GRAPHICS(v,o);
+      v2f_graphic_baked o;
+      APPLY_BAKED_GRAPHICS(v,o);
 
-    return o;
-  }
+      return o;
+    }
 
 
