@@ -1,10 +1,12 @@
 Please ask us more questions, these all had to be made up! 
 
- - Q: I'm not sure where to start!
- - A: Head over to the [getting started guide][]!
+##### Q: I'm not sure where to start! #####
 
- - Q: My objects are not moving/rotating/scaling in play mode, even though I can translate/rotate/scale them in edit mode!
- - A: You are probably using a baked rendering method, with only supports translation at runtime.  If you need rotation or scaling, consider using the dynamic rendering method, or maybe a blend shape feature.
+Head over to the [getting started guide][]!
+
+##### Q: My objects are not moving/rotating/scaling in play mode, even though I can translate/rotate/scale them in edit mode! #####
+
+You are probably using a baked rendering method, with only supports translation at runtime.  If you need rotation or scaling, consider using the dynamic rendering method, or maybe a blend shape feature.
 
 Q: Some of my objects are not displaying correctly!
 
