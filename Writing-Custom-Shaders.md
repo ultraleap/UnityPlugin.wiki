@@ -71,5 +71,8 @@ There are only a few differences you need to be aware of when writing a surface 
 
 *Always* use the `APPLY_BAKED_GRAPHICS_STANDARD`/`APPLY_DYNAMIC_GRAPHICS_STANDARD` macros instead of the non-surface macros used in the unlit vertex shaders.  These macros take in the appdata struct, and your surface shader Input struct.
 
+[variants]: https://github.com/leapmotion/UnityModules/wiki/Shader-Variants
 [BakedUnlit default shader]: https://github.com/leapmotion/UnityModules/blob/develop/Assets/LeapMotion/Modules/GraphicRenderer/Shaders/BakedUnlit.shader
 [DynamicUnlit default shader]: https://github.com/leapmotion/UnityModules/blob/develop/Assets/LeapMotion/Modules/GraphicRenderer/Shaders/DynamicUnlit.shader
+[Baked surface shader]: https://github.com/leapmotion/UnityModules/blob/develop/Assets/LeapMotion/Modules/GraphicRenderer/Shaders/BakedSurface.shader
+[Dynamic surface shader]: https://github.com/leapmotion/UnityModules/blob/develop/Assets/LeapMotion/Modules/GraphicRenderer/Shaders/DynamicSurface.shader
