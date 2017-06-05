@@ -36,3 +36,4 @@ Make sure that *all* of your sprites are packed into the same sprite atlas.  The
 
 A: Feel free to create a new ticket here!  You can create tickets to discuss features, ask questions, or report bugs!
 
+[getting started guide]: https://github.com/leapmotion/UnityModules/wiki/Getting-Started-Tutorial
