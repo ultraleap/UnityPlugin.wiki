@@ -39,5 +39,5 @@ The automatic shader variant enabling/disabling can be quite annoying even with 
 [documentation on shader variants in the manual]: https://docs.unity3d.com/Manual/SL-MultipleProgramVariants.html
 [Surface shaders]: https://docs.unity3d.com/Manual/SL-SurfaceShaders.html
 [writing your own shaders]: https://github.com/leapmotion/UnityModules/wiki/Writing-Custom-Shaders
-[shader variant warning]: www.shadervariantwarning.com
+[shader variant warning]: http://blog.leapmotion.com/wp-content/uploads/2017/06/ShaderVariantWarning.jpg
 [preferences menu]: https://github.com/leapmotion/UnityModules/wiki/Preferences-menu
