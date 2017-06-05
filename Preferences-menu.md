@@ -10,5 +10,5 @@ The Graphic Renderer module has some global preferences that can be configured b
 [preferences]: https://docs.unity3d.com/Manual/Preferences.html
 [leap graphics preferences]: http://blog.leapmotion.com/wp-content/uploads/2017/06/GraphicRendererPreferences.jpg
 [variants enabled]: https://github.com/leapmotion/UnityModules/wiki/Shader-Variants
-[writing your own shaders]: wow.com
+[writing your own shaders]: https://github.com/leapmotion/UnityModules/wiki/Writing-Custom-Shaders
 [shader variants]: https://github.com/leapmotion/UnityModules/wiki/Shader-Variants
