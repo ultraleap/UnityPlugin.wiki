@@ -45,3 +45,9 @@ The vertex shader will look mostly the same, but will include a number of macros
     }
 
 
+The notable elements of the vertex shader include:
+ - `appdata_graphic_baked` - The input to the vertex shader must be a specific type compatible with the rendering method you are using.  If you are using the baked rendering method, that is `appdata_graphic_baked` and when using the dynamic renderer that is `appdata_graphic_dynamic`.  
+ - `v2f_graphic_baked` - The output of the vertex shader must be a specific type compatible with the rendering method you are using.  If you are using the baked rendering method, that is `v2f_graphic_baked` and when using the dynamic renderer that is `v2f_graphic_dynamic`.  *However* if you want to output custom data you can define a struct of your own, just make sure to include the macro `V2F_GRAPHICAL` at the top, which will make sure all the required fields are included.
+ - `BEGIN_V2F` - This macro must always be included at the top of your vertex shader.
+ - `APPLY_BAKED_GRAPHICS` - This macro applies all of the transformations of your rendering method.  For the baked renderer the macro is `APPLY_BAKED_GRAPHICS` and for the dynamic renderer it is `APPLY_DYNAMIC_GRAPHICS`.  This macro takes in the appdata struct and fills the output struct with the correct data.
+
