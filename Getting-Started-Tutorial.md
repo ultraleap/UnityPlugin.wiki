@@ -34,10 +34,10 @@ Head over to one of your graphics, and notice the button in the top right of the
 
 This shows how it is possible for there to be multiple different rendering groups, even within the same hierarchy.  This allows you to group graphics by which features they need, whether that be textures, vertex colors, or transparency!
 
-[Tutorial_CreatingBakedRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreatingBakedRenderer.gif
-[Tutorial_AddCubeMeshGraphic]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddCubeMeshGraphic.gif
-[Tutorial_AddingATextureFeature]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddingATextureFeature.gif
-[Tutorial_AddingATexture]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_AddingATexture.gif
-[Tutorial_LotsOfGraphics]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_LotsOfGraphics.gif
-[Tutorial_CreateDynamicRenderer]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_CreateDynamicRenderer.gif
-[Tutorial_MoveToDynamicGroup]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/Tutorial_MoveToDynamicGroup.gif
+[Tutorial_CreatingBakedRenderer]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_CreatingBakedRenderer.gif
+[Tutorial_AddCubeMeshGraphic]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_AddCubeMeshGraphic.gif
+[Tutorial_AddingATextureFeature]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_AddingATextureFeature.gif
+[Tutorial_AddingATexture]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_AddingATexture.gif
+[Tutorial_LotsOfGraphics]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_LotsOfGraphics.gif
+[Tutorial_CreateDynamicRenderer]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_CreateDynamicRenderer.gif
+[Tutorial_MoveToDynamicGroup]: http://blog.leapmotion.com/wp-content/uploads/2017/06/Tutorial_MoveToDynamicGroup.gif
