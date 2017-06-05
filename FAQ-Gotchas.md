@@ -8,31 +8,31 @@ Head over to the [getting started guide][]!
 
 You are probably using a baked rendering method, with only supports translation at runtime.  If you need rotation or scaling, consider using the dynamic rendering method, or maybe a blend shape feature.
 
-Q: Some of my objects are not displaying correctly!
+##### Some of my objects are not displaying correctly! #####
 
-A: You might be exceeding the maximum graphic count that a group can support, visit the [preferences menu][] to see what your limit might be, increasing the number might help.
+You might be exceeding the maximum graphic count that a group can support, visit the [preferences menu][] to see what your limit might be, increasing the number might help.
 
-Q: I am spawning a graphic from a prefab, but the textures are not showing up properly!
+##### Q: I am spawning a graphic from a prefab, but the textures are not showing up properly! #####
 
-A: When spawning graphics from a prefab, make sure that your atlas has the `extra textures` property set up to include any textures that you might want to see at runtime.  This ensures that they are included in the atlas so they are available to your instantiated objects at runtime.
+When spawning graphics from a prefab, make sure that your atlas has the `extra textures` property set up to include any textures that you might want to see at runtime.  This ensures that they are included in the atlas so they are available to your instantiated objects at runtime.
 
-Q: I assigned a texture to my object but I can't see it, even in edit mode!
+##### Q: I assigned a texture to my object but I can't see it, even in edit mode! #####
 
-A: Make sure you have pressed the `rebuild atlas` button on the group *that your graphic is attached to*.  Each group has its own atlas, so you will need to make sure that you are rebuilding the correct one!
+Make sure you have pressed the `rebuild atlas` button on the group *that your graphic is attached to*.  Each group has its own atlas, so you will need to make sure that you are rebuilding the correct one!
 
-Q: I am changing the `vertex color` property on my graphic but I don't see any effect?
+##### Q: I am changing the `vertex color` property on my graphic but I don't see any effect? #####
 
-A: Make sure your rendering method has the `use colors` option enabled, or else vertex colors will not be included in your mesh.
+Make sure your rendering method has the `use colors` option enabled, or else vertex colors will not be included in your mesh.
 
-Q: I changed the layer of my graphic, but it doesn't seem to be having any effect?
+##### Q: I changed the layer of my graphic, but it doesn't seem to be having any effect? #####
 
-A: The layer of the graphic is not taken into account by the graphic renderer, since *all graphics for a group are always rendered on the same layer*.  This layer is configured on the *rendering method* and not on the graphic itself.
+The layer of the graphic is not taken into account by the graphic renderer, since *all graphics for a group are always rendered on the same layer*.  This layer is configured on the *rendering method* and not on the graphic itself.
 
-Q: My sprites are not showing up correctly?
+##### Q: My sprites are not showing up correctly? #####
 
-A: Make sure that *all* of your sprites are packed into the same sprite atlas.  They will need to have the same packing tag, and the same settings.  In addition, the current version of unity has a bug involving sprites and atlases, so you might need to enter/exit playmode a few times before they become visible.
+Make sure that *all* of your sprites are packed into the same sprite atlas.  They will need to have the same packing tag, and the same settings.  In addition, the current version of unity has a bug involving sprites and atlases, so you might need to enter/exit playmode a few times before they become visible.
 
-Q: My question isn't listed here!
+##### Q: My question isn't listed here! #####
 
 A: Feel free to create a new ticket here!  You can create tickets to discuss features, ask questions, or report bugs!
 
