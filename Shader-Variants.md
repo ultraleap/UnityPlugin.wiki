@@ -40,3 +40,4 @@ The automatic shader variant enabling/disabling can be quite annoying even with 
 [Surface shaders]: https://docs.unity3d.com/Manual/SL-SurfaceShaders.html
 [writing your own shaders]: https://github.com/leapmotion/UnityModules/wiki/Writing-Custom-Shaders
 [shader variant warning]: www.shadervariantwarning.com
+[preferences menu]: https://github.com/leapmotion/UnityModules/wiki/Preferences-menu
