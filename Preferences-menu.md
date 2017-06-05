@@ -8,6 +8,7 @@ The Graphic Renderer module has some global preferences that can be configured b
  - `Enable/Disable all variants` - Allows the user to globally enable or disable all variants for graphic renderer surface shaders.  For more information on variants, visit the [shader variants][] section.
 
 [preferences]: https://docs.unity3d.com/Manual/Preferences.html
+[leap graphics preferences]: wow.com
 [variants enabled]: wow.com
 [writing your own shaders]: wow.com
 [shader variants]: wow.com
