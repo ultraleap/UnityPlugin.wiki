@@ -70,3 +70,6 @@ There are only a few differences you need to be aware of when writing a surface 
 *Always* use the surface shader vertex:vert pattern to define a custom vertex shader.  Like the unlit vertex shader, the input must be either of type `appdata_graphic_baked` or `appdata_graphic_dynamic`.  Like the unlit shader, include the `BEGIN_V2F` macro at the top of your vertex shader (but after the `UNITY_INITIALIZE_OUTPUT` macro required in all surface shader vertex shaders).  
 
 *Always* use the `APPLY_BAKED_GRAPHICS_STANDARD`/`APPLY_DYNAMIC_GRAPHICS_STANDARD` macros instead of the non-surface macros used in the unlit vertex shaders.  These macros take in the appdata struct, and your surface shader Input struct.
+
+[BakedUnlit default shader]: https://github.com/leapmotion/UnityModules/blob/develop/Assets/LeapMotion/Modules/GraphicRenderer/Shaders/BakedUnlit.shader
+[DynamicUnlit default shader]: https://github.com/leapmotion/UnityModules/blob/develop/Assets/LeapMotion/Modules/GraphicRenderer/Shaders/DynamicUnlit.shader
