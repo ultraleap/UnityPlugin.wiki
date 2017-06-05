@@ -14,6 +14,7 @@
     - [[Graphical Features]]
     - [[Rendering Methods]]
     - [[Curved Spaces]]
+    - [[Preferences menu]]
     - [[Shader Variants]]
     - [[Writing Custom Shaders]]
     - [[Common Gotchas]]
