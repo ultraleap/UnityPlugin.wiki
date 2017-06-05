@@ -39,3 +39,4 @@ The automatic shader variant enabling/disabling can be quite annoying even with 
 [documentation on shader variants in the manual]: https://docs.unity3d.com/Manual/SL-MultipleProgramVariants.html
 [Surface shaders]: https://docs.unity3d.com/Manual/SL-SurfaceShaders.html
 [writing your own shaders]: www.writingyourownshaders.com
+[shader variant warning]: www.shadervariantwarning.com
