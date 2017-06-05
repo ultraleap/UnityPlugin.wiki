@@ -50,11 +50,11 @@ The spherical space component is the other pre-packaged space component in Unity
 
 Unlike the cylindrical space, the spherical space has singularities at the north and south poles where your object can be squished into a single point, or highly distorted.  See [Map Projection]() for why these singularities and distortions are unavoidable when trying to transform a rectilinear space into a spherical space.
 
-[CurvedSpaces_01]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_01.gif
-[CurvedSpaces_02]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_02.gif
-[CurvedSpaces_03]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_03.gif
-[CurvedSpaces_04]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_04.gif
+[CurvedSpaces_01]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CurvedSpaces_01.gif
+[CurvedSpaces_02]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CurvedSpaces_02.gif
+[CurvedSpaces_03]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CurvedSpaces_03.gif
+[CurvedSpaces_04]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CurvedSpaces_04.gif
 [Rectilinear]: https://en.wikipedia.org/wiki/Regular_grid#Rectilinear_grid
 [Map Projection]: https://en.wikipedia.org/wiki/Map_projection
-[CurvedSpace_Cylindrical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_Cylindrical.gif
-[CurvedSpace_Spherical]: https://github.com/leapmotion/UnityModules/blob/readme-graphic-renderer/Assets/LeapMotion/EditorResources/Documentation/CurvedSpaces_Spherical.gif
+[CurvedSpace_Cylindrical]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CurvedSpaces_Cylindrical.gif
+[CurvedSpace_Spherical]: http://blog.leapmotion.com/wp-content/uploads/2017/06/CurvedSpaces_Spherical.gif
