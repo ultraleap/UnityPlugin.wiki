@@ -28,7 +28,7 @@
 
 [Leap Motion Developer Forum][devforum]
 
-[[ Deprecated Modules | Deprecated-Modules ]]
+[[ Deprecated Modules | Home#deprecated-modules ]]
 
 [doxygen]: https://google.com
 [devsite]: https://developer.leapmotion.com/unity
