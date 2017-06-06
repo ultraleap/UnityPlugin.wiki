@@ -18,11 +18,11 @@ For more details on upgrading modules, or if your project already contains older
 
   - **[[Graphic Renderer 0.1.0 | Graphic-Renderer]]**
 
-    Designed to address the needs of mobile rendering platforms and the ergonomics of personal VR/AR interfaces, the Graphic Renderer allows you to **render an entire curved, 3D, dynamic interface in 1-3 draw calls**. The Graphic Renderer can be used in tandem with the Interaction Engine; see [[ our integration page | combining-ie-and-gr]] on the subject, which includes an example project.
+    Designed to address the needs of mobile rendering platforms and the ergonomics of personal VR/AR interfaces, the Graphic Renderer allows you to **render an entire curved, 3D, dynamic interface in 1-3 draw calls**. The Graphic Renderer can be used in tandem with the Interaction Engine; see [[this FAQ answer | FAQ-(Graphic-Renderer)#q-can-i-use-the-graphic-renderer-with-the-interaction-engine-if-i-curve-the-graphics-of-interactionbehaviours-like-buttons-and-sliders-will-i-still-be-able-to-interact-with-them]] for a link to our integration example project.
 
   - **[[Hands Module 2.1.1 | Hands-Module]]**
     
-    The tools you need to rig your 3D hand assets to work with Leap hands, including the powerful [[auto-rigging tool | handsmodule#autorigging ]].
+    The tools you need to rig your 3D hand assets to work with Leap hands, including the powerful [[auto-rigging tool | Hands-Module#autorigging ]].
 
 ## Looking for the API docs?
 
