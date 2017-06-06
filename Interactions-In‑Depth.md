@@ -1,6 +1,6 @@
 # Hovering
 
-In total, hover functionality in the Interaction Engine consists of two features, referred to as 'Hover' and 'Primary Hover' respectively.
+Hover functionality in the Interaction Engine consists of two inter-related subsystems, referred to as 'Hover' and 'Primary Hover' respectively.
 
 ## Proximity feedback ("Hover")
 
