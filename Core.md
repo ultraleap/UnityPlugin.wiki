@@ -50,7 +50,7 @@ The **LMHeadMountedRig** prefab is a ready-made VR rig to get you started buildi
 
 These hands will get you prototyping right away, and may even serve all the needs of a simple VR application.
 
-### Hand Models
+### HandModel Implementations
 
 HandModel implementations get automatically pooled by the Hand Pool, but must be added manually as groups in your Hand Pool in order to function. Drop in the prefabs and then add references to the prefabs in your HandPool component to get these hands to render.
 
@@ -66,7 +66,9 @@ A recent addition to the Core assets, Rigged Hands are the standard hands we use
 
 The Capsule Hands generate a set of spheres and cylinders to render hands using Leap hand data. They render all of the raw data available in a Leap hand in a procedural way. With relatively minor changes to the CapsuleHand. script, you can quickly create a set of hands that match your application's visual style.
 
-### Attachment Hands
+## Non-HandModels
+
+#### Attachment Hands
 
 ![][AttachmentHands]
 
