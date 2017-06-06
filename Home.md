@@ -48,19 +48,19 @@ Hop on over to [the developer forum][devforum] and post your question! We'll see
 
 These modules are currently compatible as of Core 4.1.7, but may become unsupported in the future.
   
-- _[[Interaction Engine 0.3.1 (compatibility release, deprecated) | Interaction-Engine-Beta]]_
+- _[Interaction Engine 0.3.1 (compatibility release, deprecated)][ie-beta-docs]_
 
   Support for this version of the Interaction Engine is limited. Only existing projects that contained earlier versions of the Interaction Engine beta version (pre-1.0.0) are recommended to upgrade to this module, which will preserve the project's script linkages. Upgrading from pre-1.0.0 versions of the Interaction Engine to 1.0.0 or later will break certain references in your project's scenes and require some work to restore functionality. **Warning:** This version of the Interaction Engine cannot co-exist with the latest version of the Interaction Engine in the same project.
 
-- _[[UI Input Module 1.2.0 (deprecated) | UI-Input-Module]]_
+- _[UI Input Module 1.2.0 (deprecated)][ui-input-docs]_
 
   The UI Input Module features a Leap Event System and a collection of prefabs that allow you to build UGUI (Canvas-based, flat) interfaces for your VR applications. This module's functionality is replaced largely by the Interaction Engine (3D physical interfaces) and the Graphic Renderer (easy curvature, mobile-friendly rendering).
 
-- _[[Attachments Module 1.0.4 (deprecated) | Attachments-Module]]_
+- _[Attachments Module 1.0.4 (deprecated)][attachments-module-docs]_
 
   The latest version of Core (since 4.1.7) contains an AttachmentHands.cs script that reproduces the functionality of the Attachment Module hands with a customized inspector interface. Attachment Hands as a concept has migrated to Core to satisfy dependencies for other Modules and examples.
 
-- _[[Detection Examples 1.0.3 (deprecated) | Detection-Examples-Module]]_
+- _[Detection Examples 1.0.3 (deprecated)][detection-utilities-docs]_
 
   The examples in this module demonstrate scripts in Core that have been deprecated and removed in a future Core release, since most of their functionalities have been superseded by more recent Modules or Core features.
 
@@ -68,3 +68,8 @@ These modules are currently compatible as of Core 4.1.7, but may become unsuppor
 [devforum]: https://community.leapmotion.com/c/development "Leap Motion Developer Forums"
 [devsdk]: https://developer.leapmotion.com/get-started/ "Leap Motion Developer SDK"
 [Blocks]: https://www.youtube.com/watch?v=oZ_53T2jBGg "Leap Motion Blocks Demo"
+
+[detection-utilities-docs]: https://developer.leapmotion.com/documentation/unity/unity/Unity_DetectionUtilities.html "(Deprecated) Detection Utilities Documentation"
+[attachments-module-docs]: https://developer.leapmotion.com/documentation/unity/unity/Unity_Attachments.html "(Deprecated) Attachments Module Documentation"
+[ui-input-docs]: https://developer.leapmotion.com/documentation/unity/unity/Unity_UIInput.html "(Deprecated) UI Input Module Documentation"
+[ie-beta-docs]: https://developer.leapmotion.com/documentation/unity/unity/Unity_Interaction_Engine.html "(Deprecated) Interaction Engine Beta Documentation"
