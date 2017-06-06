@@ -8,6 +8,7 @@
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
     - [[Scripting Interaction Objects]]
     - [[Interactions In‑Depth]]
+    - [[FAQ | FAQ (Interaction Engine)]]
   - **[[Graphic Renderer]]**
     - [[Getting Started Tutorial]]
     - [[Graphics]]
