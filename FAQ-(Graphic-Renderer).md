@@ -32,9 +32,15 @@ The layer of the graphic is not taken into account by the graphic renderer, sinc
 
 Make sure that *all* of your sprites are packed into the same sprite atlas.  They will need to have the same packing tag, and the same settings.  In addition, the current version of unity has a bug involving sprites and atlases, so you might need to enter/exit playmode a few times before they become visible.
 
-##### Q: My question isn't listed here! #####
+##### Q: Can I use the Graphic Renderer with the Interaction Engine? If I curve the graphics of InteractionBehaviours like buttons and sliders, will I still be able to interact with them? #####
+
+A: Yes, and yes! Every feature of the Graphic Renderer -- particularly curved spaces -- is compatible with the Interaction Engine. Check out the [Button Builder][buttonbuilder], an example project we put together that demonstrates how the two systems can work in parallel.
+
+##### My question isn't listed here! #####
 
 A: Feel free to create a new ticket here!  You can create tickets to discuss features, ask questions, or report bugs!
 
 [getting started guide]: https://github.com/leapmotion/UnityModules/wiki/Getting-Started-Tutorial
 [preferences menu]: https://github.com/leapmotion/UnityModules/wiki/Preferences-menu
+
+[buttonbuilder]: https://github.com/leapmotion/Button-Builder
