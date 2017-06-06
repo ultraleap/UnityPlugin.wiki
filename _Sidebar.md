@@ -17,7 +17,7 @@
     - [[Preferences menu]]
     - [[Shader Variants]]
     - [[Writing Custom Shaders]]
-    - [[FAQ/Gotchas]]
+    - [[FAQ]]
   - [[Hands Module | Hands-Module]]
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
