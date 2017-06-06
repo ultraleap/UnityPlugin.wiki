@@ -8,6 +8,6 @@ A: Yes, we support this via code in the Interaction Manager that watches how its
 
 **Q: I have more questions that aren't answered here!**
 
-C'mon over to the [developer forums][devforums] and we'll try to help you!
+A: Hop on over to the [developer forums][devforums] and we'll try to help you!
 
 [devforums]: https://community.leapmotion.com/c/development
