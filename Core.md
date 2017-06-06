@@ -82,7 +82,7 @@ Now that you know how to get Leap hands rendering in your scene, you may want to
 
 - **[[Useful Utilities in Core | Useful-Utilities-in-Core]]** may make your life easier when performing some common scripting tasks in VR or when prototyping new content.
 
-- Our [[Modules]] may help if your application requires physical interactions, mobile-friendly rendering, and more!
+- Our **[[Modules | https://github.com/leapmotion/UnityModules/wiki#which-modules-are-right-for-you]]** may help if your application requires physical interactions, mobile-friendly rendering, and more!
 
 [devsdk]: https://developer.leapmotion.com/get-started/ "Get Started with the Leap Motion SDK"
 [BasicVRRig]: http://blog.leapmotion.com/wp-content/uploads/2017/06/BasicVRRig.png
