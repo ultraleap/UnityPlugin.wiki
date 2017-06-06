@@ -8,7 +8,7 @@ Any interaction object within the Hover Activity Radius around an Interaction Co
 
 ## Primary Hover
 
-Interaction controllers define one or more "primary hover points," and the closest interaction object (that is currently hovered by an interaction controller) to any of the interaction controller's primary hover points will become the primarily hovered object of that controller. This status that can be queried at any time using a controller's `primaryHoveredObject` property or an interaction object's `isPrimaryHovered` property.
+Interaction controllers define one or more "primary hover points," and the closest interaction object (that is currently hovered by an interaction controller) to any of the interaction controller's primary hover points will become the primarily hovered object of that controller. This status can be queried at any time using a controller's `primaryHoveredObject` property or an interaction object's `isPrimaryHovered` property.
 
 Fundamentally, primary hover is the feature that turns unreliable interfaces into reliable ones when _only the primary hovered object_ of a given interaction controller can be depressed or otherwise interacted-with by that controller. This is why the button panel in [[Example 2 (Basic UI) | Getting-Started-%28Interaction-Engine%29#example-2-basic-ui-in-the-interaction-engine]] will only depress one button per hand at any given time, even if you clumsily throw your whole hand into the panel. The InteractionButton, InteractionToggle, and InteractionSlider classes all implement this primary-hover-only strategy in order to produce more reliable interfaces.
 
