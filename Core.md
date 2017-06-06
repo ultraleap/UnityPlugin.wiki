@@ -48,25 +48,39 @@ The **LMHeadMountedRig** prefab is a ready-made VR rig to get you started buildi
 
 ## Leap hands: The basic set
 
-### Rigged Hands
+These hands will get you prototyping right away, and may even serve all the needs of a simple VR application.
+
+### Hand Models
+
+HandModel implementations get automatically pooled by the Hand Pool, but must be added manually as groups in your Hand Pool in order to function. Drop in the prefabs and then add references to the prefabs in your HandPool component to get these hands to render.
+
+#### Rigged Hands
 
 ![][RiggedHands]
+
+A recent addition to the Core assets, Rigged Hands are the standard hands we use at Leap when building demos or VR content. They are implemented as HandModels, which means they need to be added as an group in your LeapHandController object's HandPool in order to function. If you're interested in using a custom hand mesh with a SkinnedMeshRenderer similarly to the Rigged Hands, you'll want to check out the [[Hands Module | Hands-Module]].
+
+#### Capsule Hands
+
+![][CapsuleHands] 
+
+The Capsule Hands generate a set of spheres and cylinders to render hands using Leap hand data. They render all of the raw data available in a Leap hand in a procedural way. With relatively minor changes to the CapsuleHand. script, you can quickly create a set of hands that match your application's visual style.
 
 ### Attachment Hands
 
 ![][AttachmentHands]
 
-### Capsule Hands
-
-![][CapsuleHands]
-
-### Custom hands
+Attachment Hands aren't usually used to render hands _per se_; rather, you can drag in the AttachmentHands prefab as a sibling of your camera object and use the Transforms that the script auto-generates to easily attach objects to Leap hands or to refer to specific target joints on a hand. To attach an object to a hand, just drag it to be a child of the joint you want to attach it to and align it as desired. Attachment Hands aren't Hand Models, so they don't need to be added to the Hand Pool - to function, they only require a LeapServiceProvider to be in your scene.
 
 ## Choose your adventure
 
-- **[[Core Hand Utilities | Core-Hand-Utilities]]**
+Now that you know how to get Leap hands rendering in your scene, you may want to know about other functionality available in the Core assets:
 
-- **[[Useful Utilities in Core | Useful-Utilities-in-Core]]**
+- **[[Core Hand Utilities | Core-Hand-Utilities]]** enable you to request various kinds of properties based on Leap hand objects when scripting new features and interactions for your application.
+
+- **[[Useful Utilities in Core | Useful-Utilities-in-Core]]** may make your life easier when performing some common scripting tasks in VR or when prototyping new content.
+
+- Our [[Modules]] may help if your application requires physical interactions, mobile-friendly rendering, and more!
 
 [devsdk]: https://developer.leapmotion.com/get-started/ "Get Started with the Leap Motion SDK"
 [BasicVRRig]: http://blog.leapmotion.com/wp-content/uploads/2017/06/BasicVRRig.png
