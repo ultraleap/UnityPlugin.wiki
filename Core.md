@@ -80,7 +80,7 @@ Now that you know how to get Leap hands rendering in your scene, you may want to
 
 - The Core **[[Hand Utilities | Hand-Utilities]]** enable you to request various kinds of properties based on Leap hand objects when scripting new features and interactions for your application.
 
-- Core also contains useful **[[General Utilities | General-Utilities]]** that can make your life easier when performing some common scripting tasks in VR or when prototyping new content.
+- Core also contains useful **[[General Utilities | General-Utilities-in-Core]]** that can make your life easier when performing some common scripting tasks in VR or when prototyping new content.
 
 - Our **[[Modules | https://github.com/leapmotion/UnityModules/wiki#which-modules-are-right-for-you]]** may help if your application requires physical interactions, mobile-friendly rendering, and more!
 
