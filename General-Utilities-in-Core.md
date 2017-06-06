@@ -23,8 +23,8 @@ private GameObject SecondObjectNamedFoo() {
 private void OneShotTweenUp() {
   Tween.Single()
        .Target(this.transform)
-       .ToLocalPosition(this.transform.localPosition + Vector3.up * upwardSpeed)
-       .OverTime(1F)
+       .ByLocalPosition(Vector3.up)
+       .OverTime(3F)
        .OnReachEnd(() => { Debug.Log("I'm done tweening!"); });
 }
 ```
