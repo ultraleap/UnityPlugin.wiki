@@ -18,7 +18,7 @@
     - [[Shader Variants]]
     - [[Writing Custom Shaders]]
     - [[FAQ | FAQ (Graphic Renderer)]]
-  - [[Hands Module | Hands-Module]]
+  - **[[Hands Module (under construction) | Hands-Module]]**
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
 
