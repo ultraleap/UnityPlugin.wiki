@@ -22,7 +22,7 @@
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
 
-[API Documentation][https://developer.leapmotion.com/documentation/unity/namespaces.html]
+[API Documentation | https://developer.leapmotion.com/documentation/unity/namespaces.html]
 
 [Leap Motion Developer Downloads][devsite]
 
