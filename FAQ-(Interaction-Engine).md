@@ -1,4 +1,4 @@
-**We only released recently, so this page will expand as we get to responding to questions on the [forums][devforums]!**
+**This page will expand as we receive common questions on the [forums][devforums]!**
 
 **Q: Can I translate and rotate my VR rig (player), say, on a moving ship, and still have Interaction Engine user interfaces work?**
 
