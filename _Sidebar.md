@@ -22,7 +22,7 @@
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
 
-[API Documentation | https://developer.leapmotion.com/documentation/unity/namespaces.html]
+[[API Documentation | https://developer.leapmotion.com/documentation/unity/namespaces.html]]
 
 [Leap Motion Developer Downloads][devsite]
 
@@ -30,6 +30,5 @@
 
 [[ Deprecated Modules | Home#deprecated-modules ]]
 
-[doxygen]: https://google.com
 [devsite]: https://developer.leapmotion.com/unity
 [devforum]: https://community.leapmotion.com/c/development
