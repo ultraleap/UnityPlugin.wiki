@@ -1,7 +1,6 @@
 [[Getting Started With Unity Modules | Home]]
 
 - **[[Core]]**
-  - [[Hand Utilities]]
   - [[General Utilities | General-Utilities-in-Core]]
 - **Modules**
   - **[[Interaction Engine]]**
