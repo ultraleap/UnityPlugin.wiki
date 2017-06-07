@@ -22,7 +22,7 @@
 
 [[ Upgrading Modules | Upgrading-Unity-Modules ]]
 
-[API Documentation (FIXME)][doxygen]
+[API Documentation][https://developer.leapmotion.com/documentation/unity/namespaces.html]
 
 [Leap Motion Developer Downloads][devsite]
 
