@@ -24,3 +24,12 @@ Autorigging can act on a variety of FBX assets, and works in two different ways,
 
 ![](http://blog.leapmotion.com/wp-content/uploads/2016/07/hands-module-6.png)
 
+## Step 1: Setting the Scene
+
+To try the autorigging for yourself, the Hand Module download includes an example file, Assets/LeapMotionModules/Hands/Examples/Rigged_Hands_AutoRig_Example.unity. This contains a Leap VR camera rig: LMHeadMountedRig. (For an explanation of how the camera rig works, see our posts on the new Unity Core Assets.)
+
+There are two sets of FBX hands in this file for testing the autorigging. They’ve simply been dragged from the /Hands/Models/ folder and parented under the VR camera rig. One set of hands is made of two FBXs and illustrates how the autorigger can start its process by finding names.  The other is a single file with a simple human body joint hierarchy to illustrate autorigging with Unity Mecanim’s joint mapping as a starting point.
+
+## Step 2A: Separate FBXs
+
+Bit-Size: How to AutoRig FBX Hand Assets in Your VR Project
