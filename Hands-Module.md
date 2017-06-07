@@ -78,6 +78,28 @@ Performance: Since you’re probably creating these hands for a VR application, 
 
 Joint and File Naming: To allow the autorig script find-by-name approach, joints’ names should contain one of the possible strings for each joint type according to the list below. These are pretty standard naming conventions for 3D rigs, and the common 3D packages have tools for renaming hierarchies quickly. If you plan to use Mecanim’s full Humanoid mapping, this naming is not critical.
 
+* Right hand – “right” or “_r”
+* Left hand – “left” or “_l”
+* Palm – “palm”
+* Thumb – “thumb” or “tmb”
+* Index finger – “index” or “idx”
+* Middle finger – “middle” or “mid”
+* Ring finger – “ring”
+* Pinky – “pinky” or “pin”
 
+Joint Orientation: Having proper joint orientations is critical for a couple of reasons – most importantly, for the RiggedHand and RiggedFinger scripts to be able to rotate joints at the correct angle. Joints need to be oriented with one axis pointed directly down the joint, towards its child, and another axis pointed along its main rotation axis. Notably, while this is common practice for character riggers, not all assets on the asset store are built this way. This is probably the first thing to examine when determining if an asset will work with our RiggedHand and RiggedFinger scripts.
 
+Keep in mind that the end user’s hands will be curling anatomically. Understanding the finer details – like how fingers curl toward the center of the palm, rather just folding straight in – will streamline your development and help you get more convincing poses out of your rigged hands.
+
+![](http://blog.leapmotion.com/wp-content/uploads/2016/07/hands-module-1.png)
+
+Vertex Weighting for Range of Motion and Good Deformation: Since your rigged hands may be driven by many different end users, hand models for Leap Motion tracking need to deform well through a rich range of motions. Joint placement and careful weighting for good deformations is important for quality posing.
+
+Beware the Uncanny Valley: Hyper-realism isn’t always the best approach in VR. Users almost always respond better to stylized or cartoony hands.
+
+When making 3D models for animation in the past, we’ve often used the workflow of throwing in joints and weights and a few rough poses early in the modeling process. That way, we can see how the model deforms while iterating the sculpture.
+
+But now going all the way from your 3D package to seeing your hand models in VR – driven by your hands – can take just a few moments! Iterating models and quickly seeing how they perform during live tracking is a very new and interesting workflow.
+
+This tool has been weeks in the making, and we’re really excited to see the new and interesting hand designs you create and sculpt with the Hand Module. Let us know what you think, and what\ resources you’d like to see next!
 
