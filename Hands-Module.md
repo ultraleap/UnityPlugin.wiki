@@ -1,7 +1,3 @@
-Check out our [blog post][unlocking-new-hands] on the Hands Module for information in the mean time.
-
-[unlocking-new-hands]: http://blog.leapmotion.com/unlocking-new-hands-unity-core-assets-part/ "Unlocking New Hands - Leap Motion Blog"
-
 # Hands Module 2.0: Bring Your Hand Designs to Life in Two Minutes or Less
 
 Creating new 3D hand assets for your Leap Motion projects can be a real challenge. That’s why, based on your feedback, we’ve massively automated and streamlined the pipeline for connecting 3D models to our Core Assets with Hands Module 2.0 – so what used to take hours only takes a minute or two. You can get the new module and updated assets on [our developer portal](https://developer.leapmotion.com/unity).
