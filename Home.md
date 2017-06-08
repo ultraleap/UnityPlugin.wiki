@@ -8,7 +8,7 @@ For more details on upgrading modules, or if your project already contains older
 
 ## Which modules are right for you?
 
-- **[[Core 4.1.7 | Core]]**
+- **[[Core 4.2.0 | Core]]**
 
   The dependency for all modules below, Leap Motion's Core Assets provide the foundation for VR applications with a minimal interface between Unity and the Leap Motion Controller and a collection of garbageless C# utilities. With Core, you can [[render a basic set of Leap hands | Core#handmodel-implementations]] or [[attach arbitrary objects to hand joints | Core#attachment-hands]]. Even if you aren't using the Leap Motion Controller, you may enjoy our static Tween utility, Unity object utilities, or Query, our non-allocating LINQ implementation.
 
@@ -46,7 +46,7 @@ Hop on over to [the developer forum][devforum] and post your question! We'll see
 
 ## Deprecated modules
 
-These modules are **still compatible** as of Core 4.1.7, but may become unsupported in the future.
+These modules are **still compatible** as of Core 4.2.0, but may become unsupported in the future.
   
 - _[Interaction Engine 0.3.1 (compatibility release, deprecated)][ie-beta]_
 
@@ -58,7 +58,7 @@ These modules are **still compatible** as of Core 4.1.7, but may become unsuppor
 
 - _[Attachments Module 1.0.5 (deprecated)][attachments-module]_
 
-  The latest version of Core (since 4.1.7) contains an AttachmentHands.cs script that reproduces the functionality of the Attachment Module hands with a customized inspector interface. Attachment Hands as a concept has migrated to Core to satisfy dependencies for other Modules and examples.
+  The latest version of Core (since 4.2.0) contains an AttachmentHands.cs script that reproduces the functionality of the Attachment Module hands with a customized inspector interface. Attachment Hands as a concept has migrated to Core to satisfy dependencies for other Modules and examples.
 
 - _[Detection Examples 1.0.4 (deprecated)][detection-utilities]_
 
