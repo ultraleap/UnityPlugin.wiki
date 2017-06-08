@@ -95,5 +95,4 @@ When making 3D models for animation in the past, we’ve often used the workflow
 
 But now going all the way from your 3D package to seeing your hand models in VR – driven by your hands – can take just a few moments! Iterating models and quickly seeing how they perform during live tracking is a very new and interesting workflow.
 
-This tool has been weeks in the making, and we’re really excited to see the new and interesting hand designs you create and sculpt with the Hand Module. Let us know what you think, and what\ resources you’d like to see next!
 
