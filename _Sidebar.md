@@ -1,7 +1,6 @@
 [[Getting Started With Unity Modules | Home]]
 
 - **[[Core]]**
-  - [[General Utilities | General-Utilities-in-Core]]
 - **Modules**
   - **[[Interaction Engine]]**
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
