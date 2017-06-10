@@ -8,7 +8,7 @@
 - If you see errors, make sure your project has the latest version of Core (one section up), and that your project was opened using Unity 5.6 or later.
 
 ## Update the Physics Timestep!
-Unity's physics engine has a "fixed timestep," and that timestep is not always in sync with the graphics frame rate. It is very important that you set the physics timestep to be the same as the rendering frame rate. If you are building for an Oculus or Vive, this means that your physics timestep should be 0.0111111 (corresponding to 90 frames per second). This is configured via Edit->Project Settings->Time. For more details on this process, visit [[Scripting Interaction Objects | Scripting Interaction Objects]]
+Unity's physics engine has a "fixed timestep," and that timestep is not always in sync with the graphics frame rate. It is very important that you set the physics timestep to be the same as the rendering frame rate. If you are building for an Oculus or Vive, this means that your physics timestep should be `0.0111111` (corresponding to 90 frames per second). This is configured via `Edit -> Project Settings -> Time`. For more details on this process, visit [[Scripting Interaction Objects | Scripting Interaction Objects]]
 
 ## Get to know your VR camera rig
 
