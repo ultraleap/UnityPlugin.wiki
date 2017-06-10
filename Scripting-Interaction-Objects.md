@@ -21,7 +21,7 @@ Naturally, because the Interaction Engine deals entirely in physics objects, **a
 
 Be sure to take a look at examples 2 through 6 to see how interaction objects can have their behavior fine-tuned to meet the specific needs of your application. The standard workflow for writing custom scripts for interaction objects goes something like this:
 
-- Be sure your object has an [[ InteractionBehaviour | TODO-Link-To-API ]] component (or an [[ InteractionButton | TODO-Link-To-API ]] or [[ InteractionSlider | TODO-Link-To-API ]] component, each of which inherit from InteractionBehaviour).
+- Be sure your object has an [[ InteractionBehaviour | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_behaviour.html ]] component (or an [[ InteractionButton | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_button.html ]] or [[ InteractionSlider | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_slider.html ]] component, each of which inherit from InteractionBehaviour).
 - Add your custom script to the interaction object and initialize a reference to the InteractionBehaviour component.
 ```csharp
 using Leap.Unity.Interaction;
@@ -38,7 +38,7 @@ public class CustomInteractionScript : MonoBehaviour {
 
 }
 ```
-- Check out the API documentation (or take advantage of IntelliSense!) for the [[ InteractionBehaviour | TODO-Link-To-API  ]] class to get a sense of what behavior you can control through scripting, or look at the examples below.
+- Check out the API documentation (or take advantage of IntelliSense!) for the [[ InteractionBehaviour | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_behaviour.html  ]] class to get a sense of what behavior you can control through scripting, or look at the examples below.
 
 # Examples for defining custom interaction behaviors
 
@@ -48,11 +48,11 @@ Disabling and enabling **hover**, **contact**, or **grasping** at or before runt
 
 ### Option 1: Using controller interaction types
 
-The [[ InteractionController | TODO-Link-To-API ]] class provides the `enableHovering`, `enableContact`, and `enableGrasping` properties. Setting any of these properties to false will immediately fire "End" events for the corresponding interaction type and prevent the corresponding interactions from occurring **from this controller towards any interaction object**.
+The [[ InteractionController | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_controller.html ]] class provides the `enableHovering`, `enableContact`, and `enableGrasping` properties. Setting any of these properties to false will immediately fire "End" events for the corresponding interaction type and prevent the corresponding interactions from occurring **from this controller towards any interaction object**.
 
 ### Option 2: Using object interaction overrides
 
-The [[ InteractionBehaviour | TODO-Link-To-API ]] class provides the `ignoreHover`, `ignoreContact`, and `ignoreGrasping` properties. Setting any of these properties to true will immediately fire "End" events for the corresponding interaction type (for this object only) and prevent the corresponding interactions from occurring **from any controller towards this interaction object**.
+The [[ InteractionBehaviour | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_behaviour.html ]] class provides the `ignoreHover`, `ignoreContact`, and `ignoreGrasping` properties. Setting any of these properties to true will immediately fire "End" events for the corresponding interaction type (for this object only) and prevent the corresponding interactions from occurring **from any controller towards this interaction object**.
 
 ## Constraining an object's held position and rotation
 
@@ -60,7 +60,7 @@ The [[ InteractionBehaviour | TODO-Link-To-API ]] class provides the `ignoreHove
 
 The Interaction Engine will obey the constraints you impose on interaction objects whose Rigidbodies you constrain using [Joint][joint] components. If you grasp a *non-kinematic* interaction object that has a Joint attached to it, the object will obey the constraints imposed by that joint.
 
-**If you add or remove an interaction object's Joints at runtime** and your object is graspable, you should call `_intObj.RefreshPositionLockedState()` to have the object check whether any attached Joints or Rigidbody state lock the object's position. Under these circumstances, the object must choose a different grasp orientation solver to give intuitively correct behavior. Check [[ the API documentation on this method | TODO-Link-To-API ]] for more details.
+**If you add or remove an interaction object's Joints at runtime** and your object is graspable, you should call `_intObj.RefreshPositionLockedState()` to have the object check whether any attached Joints or Rigidbody state lock the object's position. Under these circumstances, the object must choose a different grasp orientation solver to give intuitively correct behavior. Check [[ the API documentation on this method | https://developer.leapmotion.com/documentation/unity/class_leap_1_1_unity_1_1_interaction_1_1_interaction_behaviour.html#a33f9f48f2c6375cb926cc94ea2cb6f24 ]] for more details.
 
 ### Option 2: Use the OnGraspedMovement callback
 
