@@ -6,6 +6,10 @@ A: Yes, we support this via code in the Interaction Manager that watches how its
 - Translate and/or rotate the player **during FixedUpdate**. So if your player rig is childed to your ship object, make sure you ship moves during FixedUpdate.
 - Make sure the Interaction Manager moves with the player when the player is translated or rotated. The easiest way to do this is to have the Interaction Manager be a child object of your player rig object, e.g., the **LMHeadMountedRig** object.
 
+**Q: How do I implement two-handed grasping?**
+
+A: You can check a checkbox named 'Allow Multi Grasp' that is located on the interaction object itself to enable two-handed grasp for that object. If you want to know if there are two hands currently grasping an object, you can use the `graspingHands` property of the interaction behavior. This is a set of all hands currently grasping the object, so it will have a count of two if it's currently being grasped by two hands.
+
 **Q: I have more questions that aren't answered here!**
 
 A: Hop on over to the [developer forums][devforums] and we'll try to help you!
