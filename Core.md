@@ -60,6 +60,8 @@ HandModel implementations get automatically pooled by the Hand Pool, but must be
 
 A recent addition to the Core assets, Rigged Hands are the standard hands we use at Leap when building demos or VR content. They are implemented as HandModels, which means they need to be added as an group in your LeapHandController object's HandPool in order to function. If you're interested in using a custom hand mesh with a SkinnedMeshRenderer similarly to the Rigged Hands, you'll want to check out the [[Hands Module | Hands-Module]].
 
+**Note:** For Rigged Hands to look correct, you need to either set your `Quality Settings/Other/Blend Weights` to "4 Bones" (global quality setting) or override the `Skinned Mesh Renderer`s' Quality setting to "4 Bones" (override quality setting for the Rigged Hands). If you don't, the rigged hands will exhibit a strange stretch in the palm.
+
 #### Capsule Hands
 
 ![][CapsuleHands] 
