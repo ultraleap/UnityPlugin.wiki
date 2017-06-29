@@ -25,4 +25,8 @@
 - Gravity: **-4.905**
 - Enable PCM: **Enabled**
 
+## Time Settings
+
+- Fixed Timestep: **0.0111**
+
 [rigged-hands]: https://github.com/leapmotion/UnityModules/wiki/Core#rigged-hands
