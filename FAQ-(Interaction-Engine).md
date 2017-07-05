@@ -2,9 +2,13 @@
 
 **Q: Can I translate and rotate my VR rig (player), say, on a moving ship, and still have Interaction Engine user interfaces work?**
 
-A: Yes, we support this via code in the Interaction Manager that watches how its own Transform moves in between each FixedUpdate and translating the colliders in the player's Interaction Controllers accordingly. In other words, you need to make sure to:
-- Translate and/or rotate the player **during FixedUpdate**. So if your player rig is childed to your ship object, make sure you ship moves during FixedUpdate.
+A: Yes, we support this via code in the Interaction Manager that watches how its own Transform moves in between each FixedUpdate and translating the colliders in the player's Interaction Controllers accordingly. Make sure to:
+- Translate and/or rotate the player **during FixedUpdate**, **before the InteractionManager performs its own FixedUpdate**. You can ensure your movement script occurs before the InteractionManager by setting its Script Execution Order to run before Default Time (`Edit/Project Settings/Script Execution Order`). Alternatively, an easy way to receive a callback to execute just before the Interaction Manager's FixedUpdate is to subscribe to the `interactionManager.OnPrePhysicalUpdate` event.
 - Make sure the Interaction Manager moves with the player when the player is translated or rotated. The easiest way to do this is to have the Interaction Manager be a child object of your player rig object, e.g., the **LMHeadMountedRig** object.
+
+**Q: Will the Interaction Engine work at arbitrary player scales?**
+
+A: Currently, no. The Interaction Engine works best at "real-world" scale: **1 Unity distance unit = 1 real-world meter.** All of Leap Motion's Unity assets follow this rule, so you're fine if you keep our prefabs at unit scale. If you scale the player too far away from unit scale, certain interactions may stop functioning properly. We are working to support arbitrary interaction scales, but there is no timeline for this feature currently.
 
 **Q: How do I implement two-handed grasping?**
 
