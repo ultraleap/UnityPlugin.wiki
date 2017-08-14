@@ -8,15 +8,15 @@ For more details on upgrading modules, or if your project already contains older
 
 ## Which modules are right for you?
 
-- **[[Core 4.2.0 | Core]]**
+- **[[Core 4.3.0 | Core]]**
 
   The dependency for all modules below, Leap Motion's Core Assets provide the foundation for VR applications with a minimal interface between Unity and the Leap Motion Controller and a collection of garbageless C# utilities. With Core, you can [[render a basic set of Leap hands | Core#handmodel-implementations]] or [[attach arbitrary objects to hand joints | Core#attachment-hands]]. Even if you aren't using the Leap Motion Controller, you may enjoy our static Neonate utility, Unity object utilities, or Query, our non-allocating LINQ implementation.
 
-  - **[[Interaction Engine 1.0.0 | Interaction-Engine]]**
+  - **[[Interaction Engine 1.1.0 | Interaction-Engine]]**
 
     Physics representations of hands and VR controllers fine-tuned with interaction heuristics to provide a fully-featured interaction API: grasping, throwing, stable 'soft' collision feedback, and proximity. The Interaction Engine comes with a suite of examples and prefabs to power **reliable, stable 3D user interfaces** as well as any physics-critical experiences akin to Leap Motion's [Blocks][] demo.
 
-  - **[[Graphic Renderer 0.1.0 | Graphic-Renderer]]**
+  - **[[Graphic Renderer 0.1.1 | Graphic-Renderer]]**
 
     Designed to address the needs of mobile rendering platforms and the ergonomics of personal VR/AR interfaces, the Graphic Renderer allows you to **render an entire curved, 3D, dynamic interface in 1-3 draw calls**. The Graphic Renderer can be used in tandem with the Interaction Engine; see [[this FAQ answer | FAQ-(Graphic-Renderer)#q-can-i-use-the-graphic-renderer-with-the-interaction-engine-if-i-curve-the-graphics-of-interactionbehaviours-like-buttons-and-sliders-will-i-still-be-able-to-interact-with-them]] for a link to our integration example project.
 
