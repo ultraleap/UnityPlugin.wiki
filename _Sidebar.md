@@ -27,7 +27,7 @@
 
 [Leap Motion Developer Forum][devforum]
 
-[[ Deprecated Modules | Home#deprecated-modules ]]
+[[ Deprecated Modules | Deprecated-Modules ]]
 
 [devsite]: https://developer.leapmotion.com/unity
 [devforum]: https://community.leapmotion.com/c/development
