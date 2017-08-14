@@ -31,6 +31,7 @@ If you've gone through the setup process but you aren't seeing hands in your app
 - **LeapHandController** takes Frame data provided from the LeapServiceProvider and creates or updates hand models based on hands that persist from frame-to-frame. It requires a HandPool on the same GameObject to function.
 
 - **HandPool** implements a pool of Hand data objects. It is used by the LeapHandController to re-use data objects as hands enter and exit the frame. In order for the HandPool to function, you must add groups to the Model Pool array -- one for every pair of graphical IHandModels or HandModels you intend to use in your application (Capsule Hands and Rigged Hands, for example, are both implementations of HandModel). Simply increment the Model Pool size on the component and drag in the relevant Left and Right-hand models to the new model group.
+  - We also recommend keeping your HandModels in one place, under an organizational transform we call the Hand Model Parent. The HandPool provides a slot for this parent object, which it uses as the parent object of duplicate hand models that may need to be spawned. This is necessary in contexts involving more than one user at a time.
 
 The **LeapHandController** prefab contains all three of these components linked together on one GameObject and can get you up and running quickly with Leap hands.
 
