@@ -2,7 +2,7 @@
 
 **Q: Can I translate and rotate my VR rig (player), say, on a moving ship, and still have Interaction Engine user interfaces work?**
 
-A: Yes, we support this via code in the Interaction Manager that watches how its own Transform moves in between each FixedUpdate and translating the colliders in the player's Interaction Controllers accordingly. Make sure to:
+A: Yes, we support this via code in the Interaction Manager that watches how its own Transform moves in between each FixedUpdate and translating the colliders in the player's Interaction Controllers accordingly. Refer to Example 7 (as of IE 1.1.0) to see a working implementation of this functionality! In general, make sure to:
 - Translate and/or rotate the player **during FixedUpdate**, **before the InteractionManager performs its own FixedUpdate**. You can ensure your movement script occurs before the InteractionManager by setting its Script Execution Order to run before Default Time (`Edit/Project Settings/Script Execution Order`). Alternatively, an easy way to receive a callback to execute just before the Interaction Manager's FixedUpdate is to subscribe to the `interactionManager.OnPrePhysicalUpdate` event.
 - Make sure the Interaction Manager moves with the player when the player is translated or rotated. The easiest way to do this is to have the Interaction Manager be a child object of your player rig object, e.g., the **LMHeadMountedRig** object.
 
