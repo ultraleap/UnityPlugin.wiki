@@ -4,23 +4,25 @@
 
 Core is the only dependency for any Module. If you are installing any Unity Modules for a new project, you need only download the latest stable versions of Core and any modules of interest from [our developer page][devpage]. You can import new modules into your project at any time; to upgrade a module, simply delete its folder from your project to get rid of all of the files in that module, then import the latest module version.
 
+This documentation is modified as new packages are released, and always reflects the latest released packages on the developer download page.
+
 For more details on upgrading modules, or if your project already contains older versions of our modules, check out [[ our upgrade instructions | Upgrading-Unity-Modules ]] (it's easy).
 
 ## Which modules are right for you?
 
-- **[[Core 4.3.0 | Core]]**
+- **[[Core | Core]]**
 
   The dependency for all modules below, Leap Motion's Core Assets provide the foundation for VR applications with a minimal interface between Unity and the Leap Motion Controller and a collection of garbageless C# utilities. With Core, you can [[render a basic set of Leap hands | Core#handmodel-implementations]] or [[attach arbitrary objects to hand joints | Core#attachment-hands]]. Even if you aren't using the Leap Motion Controller, you may enjoy our static Neonate utility, Unity object utilities, or Query, our non-allocating LINQ implementation.
 
-  - **[[Interaction Engine 1.1.0 | Interaction-Engine]]**
+  - **[[Interaction Engine | Interaction-Engine]]**
 
     Physics representations of hands and VR controllers fine-tuned with interaction heuristics to provide a fully-featured interaction API: grasping, throwing, stable 'soft' collision feedback, and proximity. The Interaction Engine comes with a suite of examples and prefabs to power **reliable, stable 3D user interfaces** as well as any physics-critical experiences akin to Leap Motion's [Blocks][] demo.
 
-  - **[[Graphic Renderer 0.1.1 | Graphic-Renderer]]**
+  - **[[Graphic Renderer | Graphic-Renderer]]**
 
     Designed to address the needs of mobile rendering platforms and the ergonomics of personal VR/AR interfaces, the Graphic Renderer allows you to **render an entire curved, 3D, dynamic interface in 1-3 draw calls**. The Graphic Renderer can be used in tandem with the Interaction Engine; see [[this FAQ answer | FAQ-(Graphic-Renderer)#q-can-i-use-the-graphic-renderer-with-the-interaction-engine-if-i-curve-the-graphics-of-interactionbehaviours-like-buttons-and-sliders-will-i-still-be-able-to-interact-with-them]] for a link to our integration example project.
 
-  - **[[Hands Module 2.1.1 | Hands-Module]]**
+  - **[[Hands Module | Hands-Module]]**
     
     The tools you need to rig your 3D hand assets to work with Leap hands, including the powerful [[auto-rigging tool | Hands-Module#autorigging ]].
 
