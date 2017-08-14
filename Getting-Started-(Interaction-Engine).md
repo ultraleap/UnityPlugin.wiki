@@ -90,6 +90,10 @@ The AnchorableBehaviour, Anchor, and AnchorGroup components constitute an option
 
 InteractionButtons and InteractionSliders are useful on their own, but they become truly powerful tools in your UI toolkit when combined with Anchors, and Core utilities like the AttachmentHands and the Tween library to allow the user to carry around entire physical interfaces on their person in VR. This example combines all of these components to demonstrate using the Interaction Engine to build a set of portable VR interfaces.
 
+## Example 7: Moving Reference Frames
+
+The Interaction Engine keeps your interfaces working even while the player is being translated and rotated. Make sure your player moves during FixedUpdate, before the Interaction Engine performs its own FixedUpdate. Also make sure the Interaction Manager object moves with the player -- this is most easily accomplished by placing it beneath your player object in the hierarchy. This example demonstrates a working configuration you can reference for your own application.
+
 # What now?
 
 Take a look at our tips for [[scripting using interaction objects | Scripting-Interaction-Objects]] if you're ready to start coding but aren't sure about the InteractionBehaviour API or if you don't feel familiar with the nuances of working with Unity's physics engine.
