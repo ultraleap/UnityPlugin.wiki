@@ -26,6 +26,7 @@ If you've gone through the setup process but you aren't seeing hands in your app
 ## The core Leap components
 
 - **LeapServiceProvider** is the class that communicates with the Leap service running on your platform and provides Frame objects containing Leap hands to your application. You can query a LeapServiceProvider for hands, but the recommended workflow is either to use the LeapHandController and HandPool classes (which instantiate hands based on Frame data from a LeapServiceProvider automatically) or subscribe to the LeapServiceProvider's OnUpdateFrame or OnFixedFrame events, which provide Frame objects.
+  - LeapServiceProvider is an implementation of **LeapProvider**, which defines the basic interface our modules expect to use to retrieve frame data. This abstraction allows you to create your own LeapProviders, which is useful when testing or developing in a context where Leap Controller hardware isn't immediately. Under most circumstances in which a LeapServiceProvider is used, any implementation of LeapProvider will suffice.
 
 - **LeapHandController** takes Frame data provided from the LeapServiceProvider and creates or updates hand models based on hands that persist from frame-to-frame. It requires a HandPool on the same GameObject to function.
 
