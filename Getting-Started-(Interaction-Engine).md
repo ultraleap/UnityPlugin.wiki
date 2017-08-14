@@ -41,6 +41,13 @@ Generally it's a good idea to keep your scene organized. At Leap, we tend to put
 - Drag it into the Rig object so that it sits beneath your Rig object
 - Add the AttachmentHands script to it: drag the `LeapMotion/Core/Scripts/Attachments/AttachmentHands.cs` script onto the object, or use the AddComponent menu with the object selected and type `AttachmentHands`
 
+## Configure InteractionVRControllers for Grasping
+
+If you intend to use the Interaction Engine with Oculus Touch or Vive controllers, you'll need to configure your project's input settings before you'll be able to use the controllers to grasp objects. Input settings are project settings that cannot be changed by imported packages, which is why we can't configure these input settings for you. You can skip this section if you are only interested in using Leap hands with the Interaction Engine.
+
+Go to your Input Manager (`Edit->Project Settings->Input`) and set up the joystick axes you'd like to use for left-hand and right-hand grasps. (Controller triggers are still referred to as 'joysticks' in Unity's parlance.) Then make sure each InteractionVRController has its grasping axis set to the corresponding axis you set up. The default prefabs for left and right InteractionVRControllers will look for axes named `LeftVRTriggerAxis` and `RightVRTriggerAxis`, respectively.
+
+Helpful diagrams and axis labels can be found in [Unity's documentation][unity-docs-openvr-controllers].
 
 # Play through the examples
 
@@ -99,6 +106,7 @@ The Interaction Engine keeps your interfaces working even while the player is be
 Take a look at our tips for [[scripting using interaction objects | Scripting-Interaction-Objects]] if you're ready to start coding but aren't sure about the InteractionBehaviour API or if you don't feel familiar with the nuances of working with Unity's physics engine.
 
 [devsite]: https://developer.leapmotion.com/unity
+[unity-docs-openvr-controllers]: https://docs.unity3d.com/Manual/OpenVRControllers.html
 
 [InteractionObjectsExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/InteractionObjectsExample.gif
 [BasicUIExample]: http://blog.leapmotion.com/wp-content/uploads/2017/06/BasicUIExample.gif
