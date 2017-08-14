@@ -76,7 +76,7 @@ The Capsule Hands generate a set of spheres and cylinders to render hands using 
 
 ![][AttachmentHands]
 
-Attachment Hands aren't usually used to render hands _per se_; rather, you can drag in the AttachmentHands prefab as a sibling of your camera object and use the Transforms that the script auto-generates to easily attach objects to Leap hands or to refer to specific target joints on a hand. To attach an object to a hand, just drag it to be a child of the joint you want to attach it to and align it as desired. Attachment Hands aren't Hand Models, so they don't need to be added to the Hand Pool - to function, they only require a LeapServiceProvider to be in your scene.
+Attachment Hands aren't usually used to render hands _per se_; rather, you can drag in the AttachmentHands prefab as a sibling of your camera object and use the Transforms that the script auto-generates to easily attach objects to Leap hands or to refer to specific target joints on a hand. To attach an object to a hand, just drag it to be a child of the joint you want to attach it to and align it as desired. Attachment Hands aren't Hand Models, so they don't need to be added to the Hand Pool - to function, they only require an implementation of LeapProvider (e.g. a LeapServiceProvider) to be in your scene.
 
 ## Choose your adventure
 
