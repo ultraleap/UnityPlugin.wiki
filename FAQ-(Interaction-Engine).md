@@ -10,6 +10,12 @@ A: Yes, we support this via code in the Interaction Manager that watches how its
 
 A: Currently, no. The Interaction Engine works best at "real-world" scale: **1 Unity distance unit = 1 real-world meter.** All of Leap Motion's Unity assets follow this rule, so you're fine if you keep our prefabs at unit scale. If you scale the player too far away from unit scale, certain interactions may stop functioning properly. We are working to support arbitrary interaction scales, but there is no timeline for this feature currently.
 
+**Q: How can I effectively grasp very small objects?**
+
+A: If you need to be able to grasp a very small object and the object's physical colliders don't produce good grasping behaviors, try adding a new primitive collider for the object, such as a SphereCollider, with a larger radius than the object itself, and with isTrigger set to true. As long as the InteractionBehaviour is not ignoring grasping, you will be able to grasp the object by this trigger volume.
+
+However, you don't want a grasping-only trigger collider to be _too_ much larger than the object itself. In general, the larger the grasping volume is around an object, the more likely the user is to accidentally grasp objects when they don't intend to. Additionally, having overlapping grasping-only trigger colliders from multiple objects will prevent the grasp classifier from correctly picking which object to grasp.
+
 **Q: How do I implement two-handed grasping?**
 
 A: You can check a checkbox named 'Allow Multi Grasp' that is located on the interaction object itself to enable two-handed grasp for that object. If you want to know if there are two hands currently grasping an object, you can use the `graspingHands` property of the interaction behavior. This is a set of all hands currently grasping the object, so it will have a count of two if it's currently being grasped by two hands.
