@@ -5,4 +5,4 @@ To access these features, use this branch of the Leap Motion UnityModules Reposi
 
 To manually align the Leap Motion virtual device, check the Allow Manual Device Offset checkbox in the LeapVRTemporalWarping component located on the LMHeadMountedRig prefab.  These can be adjusted while running your scene in the Unity Editor.  Be sure to set values and stopping the Unity Editor playback.
 
-![Allow Manual Device Offset](http://blog.leapmotion.com/wp-content/uploads/2017/08/AllowManualDeviceOffset.png)
+![Allow Manual Device Offset](http://blog.leapmotion.com/wp-content/uploads/2017/08/Allow_Manual_Device_Offset.png)
