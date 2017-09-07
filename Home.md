@@ -44,7 +44,7 @@ If you're not seeing hands in your Unity application:
 
 ## Questions not answered here?
 
-Hop on over to [the developer forum][devforum] and post your question! We'll see how we can help.
+Check out the [[FAQ | FAQ-(Core-Assets)]], or hop on over to [the developer forum][devforum] and post your question! We'll see how we can help.
 
 [devpage]: https://developer.leapmotion.com/unity/ "Leap Motion Unity Developer Page"
 [devforum]: https://community.leapmotion.com/c/development "Leap Motion Developer Forums"
