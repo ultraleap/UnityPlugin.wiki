@@ -13,3 +13,5 @@ Naturally, this solution isn't viable if you intend for your application to be r
 ## Questions not answered here?
 
 Head over to [the developer forum][devforum] and post your question! We'll see how we can help.
+
+[devforum]: https://community.leapmotion.com/c/development "Leap Motion Developer Forums"
