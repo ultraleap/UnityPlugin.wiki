@@ -1,6 +1,7 @@
 [[Getting Started With Unity Modules | Home]]
 
 - **[[Core]]**
+  - [[FAQ | FAQ (Core Assets)]]
 - **Modules**
   - **[[Interaction Engine]]**
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
