@@ -25,6 +25,7 @@ On a specific Interaction Behaviour under its **Layer Overrides** header, check 
 
 - The Interaction Layer should have collision enabled with the contact bone layer.
 - The No Contact layer should **NOT** have collision enabled with the contact bone layer.
+- (Any collision configuration is allowed for these layers with respect to any non-contact-bone layers.)
 
 You can override both or only one of the layers for interaction objects as long as these rules are followed.
 
