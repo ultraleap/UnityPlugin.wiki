@@ -17,6 +17,17 @@ Naturally, because the Interaction Engine deals entirely in physics objects, **a
 - The update order (FixedUpdate, PhysX, Update) implies that if you move physics objects via their Rigidbodies during Update and not during FixedUpdate, the new positions/rotations will not be visible until the *next* update cycle, after the physics engine manipulates objects' Transforms via their Rigidbodies.
 - When you move a PhysX object (Rigidbody) via its Transform (`transform.position` or `transform.rotation`) _instead of its Rigidbody_ (`rigidbody.position` or `rigidbody.rotation`), you **force PhysX to immediately do some heavy recalculations internally**, so if you do this a lot to a bunch of physics objects a frame, it could be bad news for your framerate. Generally, we don't recommend doing this! (But sometimes it's necessary.)
 
+# Custom layers for interaction objects
+
+Have a custom object layer setup? No problem. Interaction objects need to switch between two layers at runtime: One to exist on when the object **can** collide with your hands (think "contact enabled"), and one to exist on when the object **can't** collide with your hands (When "contact disabled", and also when **grasping** the object).
+
+On a specific Interaction Behaviour under its **Layer Overrides** header, check `Override Interaction Layer` and `Override No Contact Layer` in its inspector to specify custom layers to use for the object when contact is enabled or disabled (e.g. due to being grasped). These layers must follow collision rules with respect to the **contact bone layer**, which is the layer that contains the Colliders that make up the bones in Interaction Hands or Interaction Controllers. (The contact bone layer is usually automatically generated, but you can specify a custom layer to use for Interaction Controllers in the Interaction Manager's inspector.) The rules are as follows:
+
+- The Interaction Layer should have collision enabled with the contact bone layer.
+- The No Contact layer should **NOT** have collision enabled with the contact bone layer.
+
+You can override both or only one of the layers for interaction objects as long as these rules are followed.
+
 # Writing custom behaviors for interaction objects
 
 Be sure to take a look at examples 2 through 6 to see how interaction objects can have their behavior fine-tuned to meet the specific needs of your application. The standard workflow for writing custom scripts for interaction objects goes something like this:
