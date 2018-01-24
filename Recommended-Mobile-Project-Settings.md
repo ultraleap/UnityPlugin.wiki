@@ -27,6 +27,6 @@
 
 ## Time Settings
 
-- Fixed Timestep: **0.0111111**
+- Fixed Timestep: **0.0166666**
 
 [rigged-hands]: https://github.com/leapmotion/UnityModules/wiki/Core#rigged-hands
