@@ -89,7 +89,7 @@ void Start() {
 
 private void onGraspedMovement(Vector3 presolvedPos, Quaternion presolvedRot,
                                Vector3 solvedPos,    Quaternion solvedRot,
-                               InteractionController graspingController) {
+                               List<InteractionController> graspingControllers) {
   // Project the vector of the motion of the object due to grasping along the world X axis.
   Vector3 movementDueToGrasp = solvedPos - presolvedPos;
   float xAxisMovement = movementDueToGrasp.x;
