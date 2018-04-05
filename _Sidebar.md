@@ -28,6 +28,8 @@
 
 [Leap Motion Developer Forum][devforum]
 
+[[ Feature Wishlist | Feature-Wishlist ]]
+
 [[ Deprecated Modules | Deprecated-Modules ]]
 
 [devsite]: https://developer.leapmotion.com/unity
