@@ -1,4 +1,4 @@
-[[Getting Started With Unity Modules | Home]]
+[[Home]]
 
 - **[[Core]]**
   - [[FAQ | FAQ (Core Assets)]]
