@@ -1,5 +1,3 @@
-# UnityModules Documentation
-
 Our latest docs can be found on GitHub Pages:
 
 https://leapmotion.github.io/UnityModules/
