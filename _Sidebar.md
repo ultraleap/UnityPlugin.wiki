@@ -1,8 +1,9 @@
 [[Home]]
 
-- **[[Core]]**
+**[[Core]]**
   - [[FAQ | FAQ (Core Assets)]]
-- **Modules**
+
+**Modules**
   - **[[Interaction Engine]]**
     - [[Getting Started | Getting-Started-(Interaction-Engine)]]
     - [[Scripting Interaction Objects]]
