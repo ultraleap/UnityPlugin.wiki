@@ -2,6 +2,6 @@ Leap Motion sensors are typically mounted on the front of a VR headset.  Each ty
 
 To access these features, use Unity Core Assets 4.3.1 or higher.
 
-To manually align the Leap Motion virtual device, check the Allow Manual Device Offset checkbox in the LeapVRTemporalWarping component located on the LMHeadMountedRig prefab.  These can be adjusted while running your scene in the Unity Editor.  Be sure to set values and stop the Unity Editor playback.
+To manually align the Leap Motion virtual device, set the **Device Offset Mode** dropdown to **Manual Head Offset** in the **LeapXRServiceProvider** component.  These can be adjusted while running your scene in the Unity Editor.  Be sure to set values and stop the Unity Editor playback.
 
-![Allow Manual Device Offset](http://blog.leapmotion.com/wp-content/uploads/2017/08/Allow_Manual_Device_Offset.png)
+![Allow Manual Device Offset](https://kxvxqg.am.files.1drv.com/y4m1PfnTOGEVmfTqggYLbZ_gUsbuuRuYC5jTITdeKjHJI0JO3j8ywcKRluVTHxrybEJ9oauFIBOPeV1HWawfB6qSKJQETXnxgG2N4_ALIHOfKoftyIf5l4TVTfc0z64yKfcDB7dr8kiptm_3BnlW2zMyhKl9zbH66g1Ic80AS5tRT1YzQoSefO4DuSYVujRkSWMYD9QTTRHkasviPB_nuLQJQ?width=940&height=577&cropmode=none)
